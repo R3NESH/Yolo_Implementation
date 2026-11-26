@@ -1,0 +1,914 @@
+{
+  "roles": {
+    "dev": {
+      "annotations": "/home/aesicdab/Desktop/Versal_AI/datasets/coco/annotations/instances_val2017.json",
+      "annotations_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+      "images": "/home/aesicdab/Desktop/Versal_AI/datasets/coco/images/val2017",
+      "categories": [
+        {
+          "supercategory": "person",
+          "id": 1,
+          "name": "person"
+        },
+        {
+          "supercategory": "vehicle",
+          "id": 2,
+          "name": "bicycle"
+        },
+        {
+          "supercategory": "vehicle",
+          "id": 3,
+          "name": "car"
+        },
+        {
+          "supercategory": "vehicle",
+          "id": 4,
+          "name": "motorcycle"
+        },
+        {
+          "supercategory": "vehicle",
+          "id": 5,
+          "name": "airplane"
+        },
+        {
+          "supercategory": "vehicle",
+          "id": 6,
+          "name": "bus"
+        },
+        {
+          "supercategory": "vehicle",
+          "id": 7,
+          "name": "train"
+        },
+        {
+          "supercategory": "vehicle",
+          "id": 8,
+          "name": "truck"
+        },
+        {
+          "supercategory": "vehicle",
+          "id": 9,
+          "name": "boat"
+        },
+        {
+          "supercategory": "outdoor",
+          "id": 10,
+          "name": "traffic light"
+        },
+        {
+          "supercategory": "outdoor",
+          "id": 11,
+          "name": "fire hydrant"
+        },
+        {
+          "supercategory": "outdoor",
+          "id": 13,
+          "name": "stop sign"
+        },
+        {
+          "supercategory": "outdoor",
+          "id": 14,
+          "name": "parking meter"
+        },
+        {
+          "supercategory": "outdoor",
+          "id": 15,
+          "name": "bench"
+        },
+        {
+          "supercategory": "animal",
+          "id": 16,
+          "name": "bird"
+        },
+        {
+          "supercategory": "animal",
+          "id": 17,
+          "name": "cat"
+        },
+        {
+          "supercategory": "animal",
+          "id": 18,
+          "name": "dog"
+        },
+        {
+          "supercategory": "animal",
+          "id": 19,
+          "name": "horse"
+        },
+        {
+          "supercategory": "animal",
+          "id": 20,
+          "name": "sheep"
+        },
+        {
+          "supercategory": "animal",
+          "id": 21,
+          "name": "cow"
+        },
+        {
+          "supercategory": "animal",
+          "id": 22,
+          "name": "elephant"
+        },
+        {
+          "supercategory": "animal",
+          "id": 23,
+          "name": "bear"
+        },
+        {
+          "supercategory": "animal",
+          "id": 24,
+          "name": "zebra"
+        },
+        {
+          "supercategory": "animal",
+          "id": 25,
+          "name": "giraffe"
+        },
+        {
+          "supercategory": "accessory",
+          "id": 27,
+          "name": "backpack"
+        },
+        {
+          "supercategory": "accessory",
+          "id": 28,
+          "name": "umbrella"
+        },
+        {
+          "supercategory": "accessory",
+          "id": 31,
+          "name": "handbag"
+        },
+        {
+          "supercategory": "accessory",
+          "id": 32,
+          "name": "tie"
+        },
+        {
+          "supercategory": "accessory",
+          "id": 33,
+          "name": "suitcase"
+        },
+        {
+          "supercategory": "sports",
+          "id": 34,
+          "name": "frisbee"
+        },
+        {
+          "supercategory": "sports",
+          "id": 35,
+          "name": "skis"
+        },
+        {
+          "supercategory": "sports",
+          "id": 36,
+          "name": "snowboard"
+        },
+        {
+          "supercategory": "sports",
+          "id": 37,
+          "name": "sports ball"
+        },
+        {
+          "supercategory": "sports",
+          "id": 38,
+          "name": "kite"
+        },
+        {
+          "supercategory": "sports",
+          "id": 39,
+          "name": "baseball bat"
+        },
+        {
+          "supercategory": "sports",
+          "id": 40,
+          "name": "baseball glove"
+        },
+        {
+          "supercategory": "sports",
+          "id": 41,
+          "name": "skateboard"
+        },
+        {
+          "supercategory": "sports",
+          "id": 42,
+          "name": "surfboard"
+        },
+        {
+          "supercategory": "sports",
+          "id": 43,
+          "name": "tennis racket"
+        },
+        {
+          "supercategory": "kitchen",
+          "id": 44,
+          "name": "bottle"
+        },
+        {
+          "supercategory": "kitchen",
+          "id": 46,
+          "name": "wine glass"
+        },
+        {
+          "supercategory": "kitchen",
+          "id": 47,
+          "name": "cup"
+        },
+        {
+          "supercategory": "kitchen",
+          "id": 48,
+          "name": "fork"
+        },
+        {
+          "supercategory": "kitchen",
+          "id": 49,
+          "name": "knife"
+        },
+        {
+          "supercategory": "kitchen",
+          "id": 50,
+          "name": "spoon"
+        },
+        {
+          "supercategory": "kitchen",
+          "id": 51,
+          "name": "bowl"
+        },
+        {
+          "supercategory": "food",
+          "id": 52,
+          "name": "banana"
+        },
+        {
+          "supercategory": "food",
+          "id": 53,
+          "name": "apple"
+        },
+        {
+          "supercategory": "food",
+          "id": 54,
+          "name": "sandwich"
+        },
+        {
+          "supercategory": "food",
+          "id": 55,
+          "name": "orange"
+        },
+        {
+          "supercategory": "food",
+          "id": 56,
+          "name": "broccoli"
+        },
+        {
+          "supercategory": "food",
+          "id": 57,
+          "name": "carrot"
+        },
+        {
+          "supercategory": "food",
+          "id": 58,
+          "name": "hot dog"
+        },
+        {
+          "supercategory": "food",
+          "id": 59,
+          "name": "pizza"
+        },
+        {
+          "supercategory": "food",
+          "id": 60,
+          "name": "donut"
+        },
+        {
+          "supercategory": "food",
+          "id": 61,
+          "name": "cake"
+        },
+        {
+          "supercategory": "furniture",
+          "id": 62,
+          "name": "chair"
+        },
+        {
+          "supercategory": "furniture",
+          "id": 63,
+          "name": "couch"
+        },
+        {
+          "supercategory": "furniture",
+          "id": 64,
+          "name": "potted plant"
+        },
+        {
+          "supercategory": "furniture",
+          "id": 65,
+          "name": "bed"
+        },
+        {
+          "supercategory": "furniture",
+          "id": 67,
+          "name": "dining table"
+        },
+        {
+          "supercategory": "furniture",
+          "id": 70,
+          "name": "toilet"
+        },
+        {
+          "supercategory": "electronic",
+          "id": 72,
+          "name": "tv"
+        },
+        {
+          "supercategory": "electronic",
+          "id": 73,
+          "name": "laptop"
+        },
+        {
+          "supercategory": "electronic",
+          "id": 74,
+          "name": "mouse"
+        },
+        {
+          "supercategory": "electronic",
+          "id": 75,
+          "name": "remote"
+        },
+        {
+          "supercategory": "electronic",
+          "id": 76,
+          "name": "keyboard"
+        },
+        {
+          "supercategory": "electronic",
+          "id": 77,
+          "name": "cell phone"
+        },
+        {
+          "supercategory": "appliance",
+          "id": 78,
+          "name": "microwave"
+        },
+        {
+          "supercategory": "appliance",
+          "id": 79,
+          "name": "oven"
+        },
+        {
+          "supercategory": "appliance",
+          "id": 80,
+          "name": "toaster"
+        },
+        {
+          "supercategory": "appliance",
+          "id": 81,
+          "name": "sink"
+        },
+        {
+          "supercategory": "appliance",
+          "id": 82,
+          "name": "refrigerator"
+        },
+        {
+          "supercategory": "indoor",
+          "id": 84,
+          "name": "book"
+        },
+        {
+          "supercategory": "indoor",
+          "id": 85,
+          "name": "clock"
+        },
+        {
+          "supercategory": "indoor",
+          "id": 86,
+          "name": "vase"
+        },
+        {
+          "supercategory": "indoor",
+          "id": 87,
+          "name": "scissors"
+        },
+        {
+          "supercategory": "indoor",
+          "id": 88,
+          "name": "teddy bear"
+        },
+        {
+          "supercategory": "indoor",
+          "id": 89,
+          "name": "hair drier"
+        },
+        {
+          "supercategory": "indoor",
+          "id": 90,
+          "name": "toothbrush"
+        }
+      ],
+      "records": [
+        {
+          "id": 139,
+          "sha256": "ffe0f0cec3b2e27aab1967229cdf0a0d7751dcdd5800322f0b8ac0dffb3b8a8d",
+          "group": "coco-image:139"
+        },
+        {
+          "id": 285,
+          "sha256": "f3a2974ce3686332609124c70e3e6a2e3aca43fccf1cd1bd7c5c03820977f57d",
+          "group": "coco-image:285"
+        },
+        {
+          "id": 632,
+          "sha256": "a4cd7f45ac1ce27eaafb254b23af7c0b18a064be08870ceaaf03b2147f2ce550",
+          "group": "coco-image:632"
+        },
+        {
+          "id": 724,
+          "sha256": "5c0e559c75d3969c8e3e297b61f61063f78045c9d4802b526ba616361f3823fd",
+          "group": "coco-image:724"
+        },
+        {
+          "id": 776,
+          "sha256": "1dd31e9059c491992be2f562624eb4093e17aee08b4f7baf5ff9ea24543b0a33",
+          "group": "coco-image:776"
+        },
+        {
+          "id": 785,
+          "sha256": "83981537a7baeafbeb9c8cb67b3484dc26433f574b3685d021fa537e277e4726",
+          "group": "coco-image:785"
+        },
+        {
+          "id": 802,
+          "sha256": "d5b79e7fa716f85ca86f46e5f518da9b6c5e26414925624d76e6476861aec495",
+          "group": "coco-image:802"
+        },
+        {
+          "id": 872,
+          "sha256": "c2aa138ee3a59b057a7ba6fc5a6a18e62af531aa7dab78a7bfd33c1cd7e55eb6",
+          "group": "coco-image:872"
+        },
+        {
+          "id": 885,
+          "sha256": "1c67b783f78b18ddb5dd20aaba4d4aacaf98e5277051688a96da096afa9cdf1f",
+          "group": "coco-image:885"
+        },
+        {
+          "id": 1000,
+          "sha256": "24bb77a31928404e45a0454b06f6a0bd54a8db103590c9d7917288a1e0269f05",
+          "group": "coco-image:1000"
+        },
+        {
+          "id": 1268,
+          "sha256": "8e85a2e71ee512fe748a3a3be9bb40b8591e8c501c0f3896efcb5be5999ec236",
+          "group": "coco-image:1268"
+        },
+        {
+          "id": 1296,
+          "sha256": "34a98da7c11bc8811e6eec445145bb16f3d5f4338945ba116edcc1fe554d181b",
+          "group": "coco-image:1296"
+        },
+        {
+          "id": 1353,
+          "sha256": "1cccef217a1e5eec2acc74d7c08a105da3ef6fdb8514e221cdea9b0b373b60ea",
+          "group": "coco-image:1353"
+        },
+        {
+          "id": 1425,
+          "sha256": "71a37c25cdf944cf0a88b66d00a66cf899a88bd55c7ac80fcf1c76329d617e6c",
+          "group": "coco-image:1425"
+        },
+        {
+          "id": 1490,
+          "sha256": "a044804a0b0186a1267acae34975932f14ede96c4a2b78fcee74e6c2fbd8414d",
+          "group": "coco-image:1490"
+        },
+        {
+          "id": 1503,
+          "sha256": "06c721f0a62bcb9fcb2d2d0cc0b9edd63092084a8773a18c4b5a7bd6fb4f095d",
+          "group": "coco-image:1503"
+        },
+        {
+          "id": 1532,
+          "sha256": "974f2af6d81f65627a680ea9f42bdee1067a0ddcdb9f8e7a945bacd21d4dc2ce",
+          "group": "coco-image:1532"
+        },
+        {
+          "id": 1584,
+          "sha256": "77131e2f74aa7e374f951a69157cf7f51e00201f81bacfa8a9ab7309b245553f",
+          "group": "coco-image:1584"
+        },
+        {
+          "id": 1675,
+          "sha256": "6ba641627c08ef424b7dc3e6cee069aa0dd49615a31c54ae0de1ecd1fabd9dea",
+          "group": "coco-image:1675"
+        },
+        {
+          "id": 1761,
+          "sha256": "c06b1845c54bb886a8fb9f8a6e908b29ceb661ffda1ca8df9a27f123806de648",
+          "group": "coco-image:1761"
+        },
+        {
+          "id": 1818,
+          "sha256": "e638b349929d13bb27e148f4303a576e0a964ef81c0907d36748e0adb822a8e6",
+          "group": "coco-image:1818"
+        },
+        {
+          "id": 1993,
+          "sha256": "039f3bfb862023bde7f835a36c32d8f59a3e66488863c2a47b7b746e78c44186",
+          "group": "coco-image:1993"
+        },
+        {
+          "id": 2006,
+          "sha256": "eda4af13818b566f8fa4f479e76286ad90cd5da2e8dfd530be0ab3637e1482ed",
+          "group": "coco-image:2006"
+        },
+        {
+          "id": 2149,
+          "sha256": "3ef0da375244c3fdbb45bcfe5689e8e46fb616c00250f9dce6aa34d301801ac5",
+          "group": "coco-image:2149"
+        },
+        {
+          "id": 2153,
+          "sha256": "8795ff243cf20405bd442631d5d1cb7e60665dd459c8d57f5764333808dd49fd",
+          "group": "coco-image:2153"
+        },
+        {
+          "id": 2157,
+          "sha256": "1a038609e5ceb0719105b1438d257c3d588e45384cb7ffe77b137e4d7e3ed477",
+          "group": "coco-image:2157"
+        },
+        {
+          "id": 2261,
+          "sha256": "1a0ad595a5675bdc7a5e95c04def56109c00d61168fd826158322fd538d70279",
+          "group": "coco-image:2261"
+        },
+        {
+          "id": 2299,
+          "sha256": "d53d17dd8ecded4ae25555a0b8e193445846c7db7a6199c3ea35b09b3021f99e",
+          "group": "coco-image:2299"
+        },
+        {
+          "id": 2431,
+          "sha256": "fa0ce7b066c2fe7bd0892aa2c6361943148db9766de60241e69d8026a18e05ad",
+          "group": "coco-image:2431"
+        },
+        {
+          "id": 2473,
+          "sha256": "2f1bfa7634a64f7999ba5488ec904ad1f85bbc63d0fe4b9fe35f52abbf8c5f4f",
+          "group": "coco-image:2473"
+        },
+        {
+          "id": 2532,
+          "sha256": "fc017f5308d348bdb6011f2312b10853ccd780a4a7369f48774ef67f499f2e77",
+          "group": "coco-image:2532"
+        },
+        {
+          "id": 2587,
+          "sha256": "bc37072a4f32bc99d6b02a684dd9bc69bd63567382315e5f497c9bb4a44c7208",
+          "group": "coco-image:2587"
+        },
+        {
+          "id": 2592,
+          "sha256": "ffa3d472d44184b1f48878f7b097189723e57a24f36c44c29e4bc561110fbf41",
+          "group": "coco-image:2592"
+        },
+        {
+          "id": 2685,
+          "sha256": "2430b9bffb5ff52dfbaf7b922ac8018547e233a5996a6b017bd1a206a46c5bdb",
+          "group": "coco-image:2685"
+        },
+        {
+          "id": 2923,
+          "sha256": "46d2a5feb3f953b59316daee47b45332f07ebde1f88eb361f29b35c1fbbb62e0",
+          "group": "coco-image:2923"
+        },
+        {
+          "id": 3156,
+          "sha256": "3c929365d99581f03b70a810819df4781ac024d88dec7e592229cbea7489a779",
+          "group": "coco-image:3156"
+        },
+        {
+          "id": 3255,
+          "sha256": "c075f51a798e65d23e1c65a3fcc7736aeae4e03fbdd126f6d6b82cb07957d28b",
+          "group": "coco-image:3255"
+        },
+        {
+          "id": 3501,
+          "sha256": "9615e4dc9099e860748ce3f839ed077fa6a1fa39a10b909c00600bf4e2b3f392",
+          "group": "coco-image:3501"
+        },
+        {
+          "id": 3553,
+          "sha256": "4286197d2b6fc18809a37a4ef3035109509fcf52782fb83894835faaa5743bea",
+          "group": "coco-image:3553"
+        },
+        {
+          "id": 3661,
+          "sha256": "8746b068c166782f4b4fb7e6be9d16e5311e9c15bc867e21409b7f5d2eddefb4",
+          "group": "coco-image:3661"
+        },
+        {
+          "id": 3845,
+          "sha256": "d5c4394c712e5c24586f2531e2adf25d14e398993cc12af561ca760f20881df0",
+          "group": "coco-image:3845"
+        },
+        {
+          "id": 3934,
+          "sha256": "c7b1180c75a332e8768a4ca76b1fe8b3e3e073e2b925d94f43fa5439535d5dcf",
+          "group": "coco-image:3934"
+        },
+        {
+          "id": 4134,
+          "sha256": "2c922f6ec30f9c4eca2b373c8808f63979c26f4d89242754b3576bf78db1108b",
+          "group": "coco-image:4134"
+        },
+        {
+          "id": 4395,
+          "sha256": "14ffbd7ab7a01e0dd7fc9676a688bd2c916766e2edb6e1d12ac9ae0ed07b122a",
+          "group": "coco-image:4395"
+        },
+        {
+          "id": 4495,
+          "sha256": "cf670ca35fb16e59ecce82eecf9bf1f60d2ee333be81b61c4ea390be2c7e7b2b",
+          "group": "coco-image:4495"
+        },
+        {
+          "id": 4765,
+          "sha256": "90fab997d1351b1c2ae1a437689245f962dbfa58e577911c9c83991490aadc5e",
+          "group": "coco-image:4765"
+        },
+        {
+          "id": 4795,
+          "sha256": "6f8994bac6aef0602d4aa4397ecd4b7d579f5b18f66058a2df021352dd22bdc6",
+          "group": "coco-image:4795"
+        },
+        {
+          "id": 5001,
+          "sha256": "99600c56dc25c72dc1cc1d1f2b09aa33b97142560b54d034fa83a38fcf3c5b0f",
+          "group": "coco-image:5001"
+        },
+        {
+          "id": 5037,
+          "sha256": "b47318f2a6f652027f6435c462fae0567d925f67ab3279d08d5da2f322322dda",
+          "group": "coco-image:5037"
+        },
+        {
+          "id": 5060,
+          "sha256": "5d3d8315695f7c718b649c06afe32c792bcce9d4a97f544fc1ba19bc592d8cd3",
+          "group": "coco-image:5060"
+        },
+        {
+          "id": 5193,
+          "sha256": "2f0360e89d71b146cbfaee05e934303864fa61d9bf1a1f5cc0c2e508b8191b8d",
+          "group": "coco-image:5193"
+        },
+        {
+          "id": 5477,
+          "sha256": "3b3ed6a27e07126c2175d168405a9bffe60b0f03555d0ac4b33ec0788bd745f2",
+          "group": "coco-image:5477"
+        },
+        {
+          "id": 5503,
+          "sha256": "ff95bf5ddb4bdbd7f4f0f96d963cd941a0a2b38cfcf7832f25113e8441a443c6",
+          "group": "coco-image:5503"
+        },
+        {
+          "id": 5529,
+          "sha256": "e06b55bf935e76ac31cd8b8a56a3978e2f552d7c967ff8a0b8d0ae3b3445db0e",
+          "group": "coco-image:5529"
+        },
+        {
+          "id": 5586,
+          "sha256": "d7c4ce5acc9c578c41ff04aa60e610423e304e66b77fff92df501c207460b349",
+          "group": "coco-image:5586"
+        },
+        {
+          "id": 5600,
+          "sha256": "37e5625d5de54eb524ad2425d855e1d9d54fcb29c3475dacffc86ab48bcaec39",
+          "group": "coco-image:5600"
+        },
+        {
+          "id": 5992,
+          "sha256": "c33842fbbd9626843b93ede50dd4908221cb0c9bf9837f58861354eec2a4ec56",
+          "group": "coco-image:5992"
+        },
+        {
+          "id": 6012,
+          "sha256": "7cd0d627b15c09f373aa613d013fb2d8ae6bd20bcce0d98aa31b963e6bcca495",
+          "group": "coco-image:6012"
+        },
+        {
+          "id": 6040,
+          "sha256": "ac74264bbc3356e0cb87cdc2edac2e2f7e519ae2c16b0a4e2b943a695163ebf6",
+          "group": "coco-image:6040"
+        },
+        {
+          "id": 6213,
+          "sha256": "0f8ce814489c07920e1f3c3a08842ff832f66340a4487d49de2feb31a45b8132",
+          "group": "coco-image:6213"
+        },
+        {
+          "id": 6460,
+          "sha256": "2526fc01ddf5bef5c5e6e1f665d63b6bc95d8ec14eab286dc080e95f9a3642cd",
+          "group": "coco-image:6460"
+        },
+        {
+          "id": 6471,
+          "sha256": "67fe4f0a7b71ecee846273d654bb8387c180229dc6c4a3060152aed0a776762f",
+          "group": "coco-image:6471"
+        },
+        {
+          "id": 6614,
+          "sha256": "5c4214d0503ea4ad699298cdca84ab631496d58d0ccdc4f6bafba9553fe067c6",
+          "group": "coco-image:6614"
+        },
+        {
+          "id": 6723,
+          "sha256": "1d3ba71e9002721a2bc18791f3c86578d6de38fb61640803657276d53e73663f",
+          "group": "coco-image:6723"
+        },
+        {
+          "id": 6763,
+          "sha256": "e3d8430df8ae6fd8021ca48ce988bcb8a1ae648be8bd3b73b1f0cc9c37f82484",
+          "group": "coco-image:6763"
+        },
+        {
+          "id": 6771,
+          "sha256": "b2cc81a8ab0c23da44dda4b6526515c68dbcb1abf939a371f750ffe22db15f95",
+          "group": "coco-image:6771"
+        },
+        {
+          "id": 6818,
+          "sha256": "99479f61ef2931ea70e161db0859e8706c6e48f13e8cb0798959f52433b01b98",
+          "group": "coco-image:6818"
+        },
+        {
+          "id": 6894,
+          "sha256": "8e2059e2f11b0c3051d105255221dd1474ab9a80907de64f0908ae8234e97c8a",
+          "group": "coco-image:6894"
+        },
+        {
+          "id": 6954,
+          "sha256": "59471a9bed5c28ac2f3ad56af1799340d6acb90f7c87d1f60360d1a9466e89ea",
+          "group": "coco-image:6954"
+        },
+        {
+          "id": 7088,
+          "sha256": "323e51d944faa233acfa36f23598bad7f8bae8107d089949ae792267bac03770",
+          "group": "coco-image:7088"
+        },
+        {
+          "id": 7108,
+          "sha256": "fe22617b02d85f3d180db14af3c300e95d259ae81035452a03f57b79e056fb78",
+          "group": "coco-image:7108"
+        },
+        {
+          "id": 7278,
+          "sha256": "b088f1fc8e86da21084e8c98b7dc9406c0da61d74e740925af6a7adeda3c3f34",
+          "group": "coco-image:7278"
+        },
+        {
+          "id": 7281,
+          "sha256": "57f3508e600d3370320487dde8665f208f11612a11caac0801c7f5fc19188ac3",
+          "group": "coco-image:7281"
+        },
+        {
+          "id": 7386,
+          "sha256": "1bb19f0a2a950a944d178c921fddaddda6f133df6367e9f75ffcaafe2cd43f83",
+          "group": "coco-image:7386"
+        },
+        {
+          "id": 7511,
+          "sha256": "105e70c573b87d7e3f034e1dc08cedcced39be4e52197139f52616c920dda3d7",
+          "group": "coco-image:7511"
+        },
+        {
+          "id": 7574,
+          "sha256": "4f26c847c2f49574978e96733efaec720dd1d1ba95a8220d0de012b7317eed47",
+          "group": "coco-image:7574"
+        },
+        {
+          "id": 7784,
+          "sha256": "2b472f58ae604977c3c288320aed7fa8823043758e1b40b9cede91921d7154eb",
+          "group": "coco-image:7784"
+        },
+        {
+          "id": 7795,
+          "sha256": "adba86ef9a0dd1557c6cd23a4833d2cec71881a3979ceff831136c367e5f2507",
+          "group": "coco-image:7795"
+        },
+        {
+          "id": 7816,
+          "sha256": "00132e042709fc7a66797374a42ff72d493a945d01afe2a48e5a526116a2aabe",
+          "group": "coco-image:7816"
+        },
+        {
+          "id": 7818,
+          "sha256": "1bb3ef4577a7c11c55545532c7ec81fe1336105e5f1b9f38e47129eae9365187",
+          "group": "coco-image:7818"
+        },
+        {
+          "id": 7888,
+          "sha256": "7c735e89b3699afc510053412ddea8e0370a1a5a2c9096713a5b255567747442",
+          "group": "coco-image:7888"
+        },
+        {
+          "id": 7977,
+          "sha256": "0acb919d23df8f5126d63556668272ed26d53fa97fbad958958c2bbe8164d690",
+          "group": "coco-image:7977"
+        },
+        {
+          "id": 7991,
+          "sha256": "63c6fae2e3defd4bc1c6f346806aef03eb11ccbd7c6bda3e479d1fbafd486db1",
+          "group": "coco-image:7991"
+        },
+        {
+          "id": 8021,
+          "sha256": "235537407867a7b894e78b3aecb55b33b14b64cbb23ca376a00d34c62a1a63a6",
+          "group": "coco-image:8021"
+        },
+        {
+          "id": 8211,
+          "sha256": "8a52b7177994a207b4f463d591c3c0f1ffd00b42dcdf17cc8f8984bfae17d110",
+          "group": "coco-image:8211"
+        },
+        {
+          "id": 8277,
+          "sha256": "692fc5469af5fffdc0dac05e709a0ac1380dca32d4c57436903b122f3c3558dc",
+          "group": "coco-image:8277"
+        },
+        {
+          "id": 8532,
+          "sha256": "237e72d5ffb557b5052b918c01a4fb15e6bb7dd2151bba9c0538de0024c941f9",
+          "group": "coco-image:8532"
+        },
+        {
+          "id": 8629,
+          "sha256": "cb4972816eb01ebee8f3bde47a4993972951671e990dca797ad0fa9e0f385c11",
+          "group": "coco-image:8629"
+        },
+        {
+          "id": 8690,
+          "sha256": "feca143d5e249b9fcaca7090c2400125ee19c7ad883c11fffe55e8bb451e7429",
+          "group": "coco-image:8690"
+        },
+        {
+          "id": 8762,
+          "sha256": "8b8aa2412ac3502dbb4b8a7d7987359d4049cf70e7177748e907e3ddfa3211ce",
+          "group": "coco-image:8762"
+        },
+        {
+          "id": 8844,
+          "sha256": "bd8133fe5862ea2b0b308db3c1d96b23012f2f667d43cb524d35ac1b710670a4",
+          "group": "coco-image:8844"
+        },
+        {
+          "id": 8899,
+          "sha256": "5643dd54684df9750a16660fcb033e3acda2eff9c809cb69acb428b1184cadd1",
+          "group": "coco-image:8899"
+        },
+        {
+          "id": 9378,
+          "sha256": "39ac6327aa1b887ff2ae06588576f497d642bbbf3682eb1eada4574087fcc1e5",
+          "group": "coco-image:9378"
+        },
+        {
+          "id": 9400,
+          "sha256": "1a613f9b09db3b7bedb626af3e3951ac1709f6036d4e1405f6e8463816108222",
+          "group": "coco-image:9400"
+        },
+        {
+          "id": 9448,
+          "sha256": "bd6ac1c94ef4599bd7f9d0f43ba0dab52b0afc34a872ee3acc83a20c8e8a6f3f",
+          "group": "coco-image:9448"
+        },
+        {
+          "id": 9483,
+          "sha256": "c7e6e15f4db067c3e09ab8605759be9d850e2d5c45ea4dfb9cda8f5d85308ea4",
+          "group": "coco-image:9483"
+        },
+        {
+          "id": 9590,
+          "sha256": "93cdd55e59cf7d32c481ca5b00b1b9c64f8b8f44020f64a97752a767fd7571ee",
+          "group": "coco-image:9590"
+        },
+        {
+          "id": 9769,
+          "sha256": "f5e6d63081ba8fbb2a59770144d7c2350de6a1a8288e15565df7dd1bd87d85bf",
+          "group": "coco-image:9769"
+        },
+        {
+          "id": 9772,
+          "sha256": "ab798f0ee5d1bed52376a5ee8bfbd973cb4c4fface481a9bc7a3ff5d9c57b4c7",
+          "group": "coco-image:9772"
+        },
+        {
+          "id": 9891,
+          "sha256": "dc8292c102663e64a5fcf7477e8ab5f5289660099817e7d52f40e3918784dc0e",
+          "group": "coco-image:9891"
+        }
+      ]
+    }
+  },
+  "status": "REUSED PUBLIC VALIDATION: diagnostics only; not a training or final-test manifest"
+}

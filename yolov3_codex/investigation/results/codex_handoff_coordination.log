@@ -1,0 +1,12 @@
+test_common_kpi_rejects_contention_or_skipped_images (__main__.Coordination.test_common_kpi_rejects_contention_or_skipped_images) ... ok
+test_directory_lock_excludes_others_and_cleans_failed_job (__main__.Coordination.test_directory_lock_excludes_others_and_cleans_failed_job) ... Board busy: codex test token=2a5ee0f19faa4f1198ba013d56ac784e Thu Nov 26 13:56:04 IST 2026
+ok
+test_gpu_training_fails_before_torch_without_user_approval (__main__.Coordination.test_gpu_training_fails_before_torch_without_user_approval) ... ok
+test_other_detector_family_is_rejected_before_training (__main__.Coordination.test_other_detector_family_is_rejected_before_training) ... ok
+test_raw_job_requires_lock_and_protected_path_is_rejected (__main__.Coordination.test_raw_job_requires_lock_and_protected_path_is_rejected) ... ok
+test_refuse_release_after_ownership_change_or_active_marker (__main__.Coordination.test_refuse_release_after_ownership_change_or_active_marker) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.138s
+
+OK

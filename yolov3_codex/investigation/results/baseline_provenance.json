@@ -1,0 +1,7 @@
+{
+  "source": "yolov3_test/runs/train/exp2/weights/best.pt",
+  "copy": "yolov3_codex/baseline_80class.pt",
+  "sha256": "c1381c6f5f8322a7c60711a95e652f0460ed787efa1b5460632d4fa287c2f15b",
+  "bytes": 276736084,
+  "reason": "Existing 80-class checkpoint produces person detections in saved board predictions; original and named merged23 weights have reported shifted learned labels."
+}

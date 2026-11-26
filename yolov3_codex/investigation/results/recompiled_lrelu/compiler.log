@@ -1,0 +1,13 @@
+[UNILOG][INFO] Compile mode: dpu
+[UNILOG][INFO] Debug mode: null
+[UNILOG][INFO] Target architecture: DPUCVDX8G_ISA3_C32B6
+[UNILOG][INFO] Graph name: YOLOv3DPUWrapper, with op num: 415
+[UNILOG][INFO] Begin to compile...
+[UNILOG][INFO] Total device subgraph number 5, DPU subgraph number 1
+[UNILOG][INFO] Compile done.
+[UNILOG][INFO] The meta json is saved to "/results/recompiled_lrelu/meta.json"
+[UNILOG][INFO] The compiled xmodel is saved to "/results/recompiled_lrelu/candidate.xmodel"
+[UNILOG][INFO] The compiled xmodel's md5sum is 9509b83430a62e85a3fe40fcd628249e, and has been saved to "/results/recompiled_lrelu/md5sum.txt"
+**************************************************
+* VITIS_AI Compilation - Xilinx Inc.
+**************************************************

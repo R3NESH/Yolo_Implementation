@@ -1,0 +1,270 @@
+{
+  "as_of_client_date": "2026-11-26",
+  "raw_inputs": {
+    "training_annotations_sha256": "610fce4944abdeb15354cc765333805529359d12d88f2f711393ca586901d01d",
+    "validation_annotations_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+    "weights": {
+      "source": "yolov3_test/runs/train/exp2/weights/best.pt",
+      "copy": "yolov3_codex/baseline_80class.pt",
+      "sha256": "c1381c6f5f8322a7c60711a95e652f0460ed787efa1b5460632d4fa287c2f15b",
+      "bytes": 276736084,
+      "reason": "Existing 80-class checkpoint produces person detections in saved board predictions; original and named merged23 weights have reported shifted learned labels."
+    }
+  },
+  "environment": {
+    "gpu_available": false,
+    "host_pytorch": "2.13.0+cu130",
+    "vitis_pytorch": "1.13.1",
+    "nndct": "3.5.0+60df3f1+torch1.13.1",
+    "image_tag": "xilinx/vitis-ai-pytorch-cpu:latest",
+    "image_digest": "not captured; pin and archive image digest before tournament",
+    "compiler_arch_target": "DPUCVDX8G_ISA3_C32B6",
+    "board_ssh_reachable": true,
+    "new_board_profile": "not run; DPU resource busy; probe stopped",
+    "training_images_at_host_path": "absent; annotations and val2017 images present",
+    "field_test": "not provided"
+  },
+  "primary_sources": {
+    "AMD operator matrix (screening, 3.0)": "https://docs.amd.com/r/3.0-English/ug1414-vitis-ai/Currently-Supported-Operators",
+    "AMD DPUCVDX8G product guide": "https://docs.amd.com/r/en-US/pg389-dpucvdx8g/Features",
+    "AMD native QAT API": "https://docs.amd.com/r/3.0-English/ug1414-vitis-ai/vai_q_pytorch-QAT",
+    "AMD target-aware quantization": "https://docs.amd.com/r/3.0-English/ug1414-vitis-ai/Hardware-Aware-Quantization-Strategy",
+    "YOLOv4": "https://arxiv.org/abs/2004.10934",
+    "CIoU": "https://arxiv.org/abs/1911.08287",
+    "Focal loss": "https://arxiv.org/abs/1708.02002",
+    "Foreground feature detector distillation": "https://arxiv.org/abs/1906.03609",
+    "LSQ": "https://arxiv.org/abs/1902.08153",
+    "BOHB": "https://proceedings.mlr.press/v80/falkner18a.html",
+    "HAWQ-V3": "https://arxiv.org/abs/2011.10680",
+    "Network slimming": "https://arxiv.org/abs/1708.06519",
+    "DARTS": "https://arxiv.org/abs/1806.09055",
+    "ProxylessNAS": "https://arxiv.org/abs/1812.00332",
+    "RepVGG": "https://arxiv.org/abs/2101.03697",
+    "YOLOv6 report": "https://arxiv.org/abs/2209.02976",
+    "Soft-NMS": "https://arxiv.org/abs/1704.04503",
+    "SAM": "https://arxiv.org/abs/2010.01412",
+    "NSGA-II original paper": "https://web.njit.edu/~horacio/Math451H/download/2002-6-2-DEB-NSGA-II.pdf",
+    "MOEA/D": "https://doi.org/10.1109/tevc.2007.892759",
+    "Optuna algorithms": "https://optuna.readthedocs.io/en/v4.2.0/tutorial/10_key_features/003_efficient_optimization_algorithms.html",
+    "LSQ patent": "https://patents.google.com/patent/US11823054B2/en",
+    "NMS patent": "https://patents.google.com/patent/US11798269B2/en",
+    "YOLOv3 attention China grant": "https://patents.google.com/patent/CN113837275B/en",
+    "YOLOv3 pruning China application": "https://patents.google.com/patent/CN113947203A/en",
+    "Expired US pruning patent": "https://patents.google.com/patent/US5636326A/en",
+    "Inconsistent-status China compression application": "https://patents.google.com/patent/CN110895714A/en",
+    "Pinned Optuna package": "https://pypi.org/project/optuna/4.2.1/"
+  },
+  "historical_metric_sources": [
+    {
+      "path": "yolov3_test/board_results/lrelu_metrics.csv",
+      "sha256": "1b6aa4afe3b08fdfc35e1ebf7ddb81603ff5c9a8cc0c11b5a220632b735cda00"
+    },
+    {
+      "path": "yolov3_test/board_results/orig_metrics.csv",
+      "sha256": "73f422ca46ea3b72f38175dbdb16e6f2bacee53922e3104dc1e3b04086e3a327"
+    },
+    {
+      "path": "yolov3_test/board_results/silu_metrics.csv",
+      "sha256": "d54f515f6c3f06dbafecfacaeeb1477d10b1b1d98cad0ca15552c0640c92bb48"
+    },
+    {
+      "path": "yolov3_test/board_results/orig_metrics_shifted.csv",
+      "sha256": "b1e84bdbc3fe8b5b86170c1dae573dd1d58663a0075884b68e5c9c7a2f8c979f"
+    },
+    {
+      "path": "Yolo_v8_Versal_Implementation/board_results/metrics/yolov8m_metrics.csv",
+      "sha256": "8ceeefb7e0923c91e87dd717aefb9c3ce1e911c1bd5c881aae10d5e503238ef9"
+    },
+    {
+      "path": "Yolo_v8_Versal_Implementation/board_results/metrics/quantization_effect.csv",
+      "sha256": "575ecc0fb772203635d7f50231ae9dbe8f4a4bc489eaf03c906054f858b9a68e"
+    },
+    {
+      "path": "Yolo_v8_Versal_Implementation/board_results/metrics/yolov8s_metrics.csv",
+      "sha256": "0479a6f4f63b80cf75c27e5bd9205d4b79df71e40fe525b7a6d8fe1f88c33e31"
+    },
+    {
+      "path": "Yolo_v8_Versal_Implementation/board_results/metrics/all_models_metrics.csv",
+      "sha256": "7d0a2e916b06e9ebb3f6b7b0058f68370a65baea1c4986c687c04fab3232b3dc"
+    },
+    {
+      "path": "Yolo_v8_Versal_Implementation/board_results/metrics/yolov8n_metrics.csv",
+      "sha256": "326c96268d3f6a44c1c3fd6a2625c4a5de0b82eb1f0d35f6733f4423df464070"
+    },
+    {
+      "path": "Yolo_v8_Versal_Implementation/board_results/metrics/yolov8l_metrics.csv",
+      "sha256": "f551770cd0025db32f4be269d4915bd75547bcb166d0ff4529da10098670c0fd"
+    },
+    {
+      "path": "Yolo_v8_Versal_Implementation/board_results/metrics/yolov8s_leaky_metrics.csv",
+      "sha256": "bb46846c7c88737f05d88cf61ad510379f7354baaed08de668021d53b57a7078"
+    }
+  ],
+  "new_evidence": [
+    {
+      "path": "yolov3_codex/investigation/results/baseline_metadata.json",
+      "sha256": "ab00870bc2cfe42a96df2cf034b79548623e4ca829aea8df7c8021c179071db7"
+    },
+    {
+      "path": "yolov3_codex/investigation/results/baseline_provenance.json",
+      "sha256": "0e496a41f0d4ca2f9ae03308896ec22ead586da6e0bfc037611751fea5fda1f3"
+    },
+    {
+      "path": "yolov3_codex/investigation/results/compiler_lrelu.json",
+      "sha256": "f50215726e31dfacc153db2e24d3d320b69c92fd37b300c2d32bc430215c76e9"
+    },
+    {
+      "path": "yolov3_codex/investigation/results/compiler_lrelu_graph.json",
+      "sha256": "fb3a9c850ab4d7dfc594295d803cfd852f1810e57c6f0a5bfc010b46bdfa9119"
+    },
+    {
+      "path": "yolov3_codex/investigation/results/compiler_original_rejected.json",
+      "sha256": "025229c96acc568c758f750a614a8952672ab1dd3f575617803f871f6f48941f"
+    },
+    {
+      "path": "yolov3_codex/investigation/results/compiler_v8s_graph.json",
+      "sha256": "c3dd4d6a255c603ce632cb4dce9ad96c1a041991c2000874081ae0ef1398ee4e"
+    },
+    {
+      "path": "yolov3_codex/investigation/results/development_audit.json",
+      "sha256": "c3d6c1839d111db45bfa3375d8ed0e2becb38810f87a64ed6af9edfd0d0ba6eb"
+    },
+    {
+      "path": "yolov3_codex/investigation/results/diagnostic_manifest.json",
+      "sha256": "66d4ab4fc5b17c7af2f7a23ad36250b962e0e13f3b314195b3e67439b96f9b34"
+    },
+    {
+      "path": "yolov3_codex/investigation/results/float_letterbox_100.json",
+      "sha256": "7ba7df30fc4d9c4c4221b4e4b79ea1af754535cf268b6cc48a01d401dd83c46a"
+    },
+    {
+      "path": "yolov3_codex/investigation/results/float_letterbox_100.json.predictions.json",
+      "sha256": "14164b0244cefe31d5e0dc90e6bbbdb316525790fa3acda54aad5c39e9a6bcb4"
+    },
+    {
+      "path": "yolov3_codex/investigation/results/float_resize_100.json",
+      "sha256": "e3974e8d6ea16b43425a2d407d037877467af5e1c9bc406ce712606876195160"
+    },
+    {
+      "path": "yolov3_codex/investigation/results/float_resize_100.json.predictions.json",
+      "sha256": "43926e4ad7a2807fb7896561cf6a772f668f699b57e88fddf65c149ddf3f984f"
+    },
+    {
+      "path": "yolov3_codex/investigation/results/historical_metrics_snapshot.json",
+      "sha256": "baf859e10a3d434adf20b1227186fdd9e8f0b00f90b176fdd0a32c9cfbfc3045"
+    },
+    {
+      "path": "yolov3_codex/investigation/results/literal_zero_cpu_rejected.json",
+      "sha256": "4911d519a9b676eef1aa21af40668609c14c2f47dcd98996d3331cf77663ef65"
+    },
+    {
+      "path": "yolov3_codex/investigation/results/training_label_audit.json",
+      "sha256": "3f368bc87f31077d0ed7f39aa3d3127bfeb0ccd5a68aaa07605709e8d1712f13"
+    }
+  ],
+  "limits": "No numeric ceiling supplied. Measured-reference ceiling and energy must be locked before training; all entries cap at 24 allocated GPU-hours.",
+  "outcome": "Investigation and executable harness prepared; no GPU tournament winner or <0.5 AP-point quantization result claimed.",
+  "host_package_versions": {
+    "torch": "2.13.0",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "pycocotools": "2.0.11",
+    "opencv-python": "5.0.0.93",
+    "packaging": "26.2",
+    "PyYAML": "6.0.3"
+  },
+  "implementation_files": [
+    {
+      "path": "yolov3_codex/investigation/adjudicate.py",
+      "sha256": "be60d81754f781cdf418b1ce1919dd4dc2f96277cd792adaec2debd0ee8328ba"
+    },
+    {
+      "path": "yolov3_codex/investigation/allocate.py",
+      "sha256": "f3369956e3814d14e94b3068efd5553f7fa1eb8d172827aaff11be9abcad3c38"
+    },
+    {
+      "path": "yolov3_codex/investigation/audit.py",
+      "sha256": "948b600bb7251fa55c85f194b5a207b6c00aff7b1b78fd28f1a74cfb8a539519"
+    },
+    {
+      "path": "yolov3_codex/investigation/board_access.py",
+      "sha256": "58e73a371cf6264613ca0b0e66b07a265be2e531b3b39b8fda1992a226c2c8b0"
+    },
+    {
+      "path": "yolov3_codex/investigation/common.py",
+      "sha256": "1f6db560e1916d3a346dd1a3e470ce01829a15d654cc638a431e08ec5a90b577"
+    },
+    {
+      "path": "yolov3_codex/investigation/compile_gate.py",
+      "sha256": "bddfbe38d77e4931207a354ae29043c3ac96e47ef4c50556008f55623166d74e"
+    },
+    {
+      "path": "yolov3_codex/investigation/confidence.py",
+      "sha256": "a9f7506c382e51f28060f46a74c87b12595da09dff86cc4ee03fcb38ca45bbc0"
+    },
+    {
+      "path": "yolov3_codex/investigation/data_manifest.py",
+      "sha256": "813c563104d7c1d2e793b3ae6e3b5ce61f06a44aabeb4bcc133b445b4ba8ac48"
+    },
+    {
+      "path": "yolov3_codex/investigation/deploy_trial.py",
+      "sha256": "0f54117a9227b0fb07429b7c9ec2b1601084ded6af5024e5caa3f50dddafbeab"
+    },
+    {
+      "path": "yolov3_codex/investigation/final_kpi.py",
+      "sha256": "1268afc8177995892c1492c80afb965d3eafa65878d3e3cd006f4b16797b55ab"
+    },
+    {
+      "path": "yolov3_codex/investigation/full_decode.py",
+      "sha256": "269c8aac316f9dc79c136c39189c4e0733dcd2daa556f115acad5426f8aa8aaf"
+    },
+    {
+      "path": "yolov3_codex/investigation/judge.py",
+      "sha256": "321a845d122d327b48e0990419a85d5ea85d094883fa711b5e59cfd3466223e0"
+    },
+    {
+      "path": "yolov3_codex/investigation/quantize.py",
+      "sha256": "d1b569c7cdf5d5b820edcd403b08b2ce86b282556236e24eead37ca991042843"
+    },
+    {
+      "path": "yolov3_codex/investigation/test_coordination.py",
+      "sha256": "47bd9300931bca19c1b3272d580303e33fcf9dfd20130febdb26182869fa6f67"
+    },
+    {
+      "path": "yolov3_codex/investigation/test_harness.py",
+      "sha256": "9aa6b8b9211e3ea9fab2d6688463cf2fde1e8232e3184e2c7436cdabde6abc41"
+    },
+    {
+      "path": "yolov3_codex/investigation/tournament.py",
+      "sha256": "3acc6aeabdbe13f6d56447c05bc2e6c43e5d38952448404106deb7b62416cfb0"
+    },
+    {
+      "path": "yolov3_codex/investigation/train_trial.py",
+      "sha256": "753039b41ecf670824eb84bde8513305699e9c6e5b6ae7964a2bec86b0a0f614"
+    }
+  ],
+  "copied_source_changes_since_snapshot": [
+    "vitis_run.sh"
+  ],
+  "verification": {
+    "unit_contracts_passed": 7,
+    "cpu_smoke": "one step with KD, pruning, spatial restoration, checkpoint export/raw inference",
+    "compiler_existing_lrelu": "compiled successfully; zero internal fallback ops",
+    "gpu_tournament": "not run",
+    "fresh_board_profile": "not run; resource busy",
+    "native_QAT_adapter": "not implemented/validated; explicitly marked follow-up",
+    "coordination_unit_contracts_passed": 6,
+    "shared_KPI_dry_run": "no SSH/model execution; plan saved in codex_shared_kpi_dryrun/codex_plan.json"
+  },
+  "coordination_update": "results/codex_coordination.json",
+  "compiler_test_artifact_retirement": {
+    "artifact": "yolov3_codex/investigation/results/recompiled_lrelu/candidate.xmodel",
+    "compressed_artifact": "yolov3_codex/investigation/results/recompiled_lrelu/candidate.xmodel.gz",
+    "sha256_uncompressed": "23c31b16637476db0ce0dcce7a2bbbd233e33c56c39f3d2424d5c39fa2e4ddae",
+    "bytes_before": 34858232,
+    "bytes_after": 24722445,
+    "reason": "Regenerable compiler-test duplicate compressed and uncompressed scratch removed under user disk policy."
+  },
+  "active_model_scope": "YOLOv3 only; prior cross-model evidence is historical",
+  "scope_update": "results/codex_model_scope.json"
+}

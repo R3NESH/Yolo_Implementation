@@ -1,0 +1,20 @@
+{
+  "source": "Explicit user instructions on 2026-11-26",
+  "timezone": "Asia/Kolkata",
+  "board_host": "root@192.168.1.21",
+  "shared_directory_lock": "/tmp/vck190.lock",
+  "board_writable_root": "/SD_Card_Backup/Codex",
+  "claude_board_root_read_only": "/SD_Card_Backup/YoloV3",
+  "board_jobs_started_this_update": 0,
+  "gpu_training_started_this_update": false,
+  "gpu_training_authorized": false,
+  "claude_estimated_board_finish": "2026-11-26 16:00 Asia/Kolkata",
+  "claude_estimated_gpu_finish": "2026-11-26 21:00 Asia/Kolkata",
+  "estimates_are_not_authorization": true,
+  "gpu": "RTX A400 4 GB; Claude approximately 2.4 GB",
+  "new_coordination_tests_passed": 5,
+  "existing_cpu_contract_tests_passed": 7,
+  "final_comparison": "Unmodified shared board_kpi_vck190.py, all 5000 COCO val2017, tag codex, kpi_codex, confidence 0.001, IoU 0.45; contention or skipped images invalidates result",
+  "packages_installed_this_update": false,
+  "commits_or_pushes": false
+}

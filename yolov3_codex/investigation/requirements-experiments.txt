@@ -1,0 +1,6 @@
+# Reuse a CUDA-capable PyTorch environment compatible with the copied YOLOv3 code.
+# Vitis AI quantization/compilation runs in the pinned AMD container, not this pip environment.
+optuna==4.2.1
+pycocotools>=2.0.7,<3
+packaging>=23
+PyYAML>=6

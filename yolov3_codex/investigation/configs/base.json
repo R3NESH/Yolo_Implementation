@@ -1,0 +1,32 @@
+{
+  "family": "v3",
+  "input_size": 416,
+  "batch_size": 1,
+  "kd_weight": 0.25,
+  "keep_fractions": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "restore_p3_p4_p5": [
+    0,
+    0,
+    0
+  ],
+  "warmup_steps": 100,
+  "hyp": {
+    "lr0": 0.001,
+    "momentum": 0.937,
+    "weight_decay": 0.0005,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.3,
+    "translate": 0.05,
+    "scale": 0.25,
+    "fliplr": 0.5,
+    "fl_gamma": 0.0
+  },
+  "gpu_note": "RTX A400 4 GB: start with batch 1; validate peak memory only after user approval. No concurrent GPU training.",
+  "deployment_preprocess": "resize",
+  "decode_policy": "project"
+}

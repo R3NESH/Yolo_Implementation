@@ -1,0 +1,983 @@
+{
+  "source_directory": "/home/aesicdab/Documents/Yolo_v3_AB_New_Clone/yolov3_test",
+  "created_at_utc": "2026-11-26T06:33:28.063673+00:00",
+  "status": "investigation prepared; GPU tournament and untouched field-test evaluation pending",
+  "baseline_checkpoint": "yolov3_original.pt",
+  "additional_checkpoint": "yolov3_merged23_e75.pt",
+  "excluded": [
+    "compiled*/",
+    "quantize_result*/",
+    "runs/",
+    "board_results/",
+    "vitis_out/",
+    "__pycache__/",
+    ".git/",
+    "*.pyc",
+    "*.pyo",
+    "*.swp",
+    "*.swo",
+    "yolov5n.pt"
+  ],
+  "files": [
+    {
+      "path": "data/Argoverse.yaml",
+      "bytes": 2752,
+      "sha256": "a39d2e19809212960eab7787ff231461d08ff0c506836f52c4f0cfdd9de06720"
+    },
+    {
+      "path": "data/GlobalWheat2020.yaml",
+      "bytes": 1909,
+      "sha256": "6b6fef9f2ec621fa4bb8dcb232f10525ed3be227342926370b5c207ee08fda93"
+    },
+    {
+      "path": "data/ImageNet.yaml",
+      "bytes": 18890,
+      "sha256": "0498af81e749ae7cd13950a4d7447bc87b4eb37cd8c05d9e4f35ec9d026337ee"
+    },
+    {
+      "path": "data/SKU-110K.yaml",
+      "bytes": 2360,
+      "sha256": "7e6429ed6a2b7166f99df47a0f0d837bf93b98147e78ebce16b1f06c17662106"
+    },
+    {
+      "path": "data/VisDrone.yaml",
+      "bytes": 2998,
+      "sha256": "9f69e936f3e18c8a82e155253c5f6de4e6eeb3b7e993cebcf31e41898fb232d8"
+    },
+    {
+      "path": "data/coco.yaml",
+      "bytes": 2516,
+      "sha256": "84b57eac45e1ac569972d0be593b169cb5248c796ed63088b6a2c57e3a6f54ba"
+    },
+    {
+      "path": "data/coco128-seg.yaml",
+      "bytes": 1928,
+      "sha256": "fe4e26386a29608f4183034a7cf647a1d67a621d86f4a331e6a8cd6c3252b8a5"
+    },
+    {
+      "path": "data/coco128.yaml",
+      "bytes": 1765,
+      "sha256": "9e9e5c3dfd30a1d99d5e85f2a250019ecff878074a7f99173c4be538f85eafe5"
+    },
+    {
+      "path": "data/custom_coco.yaml",
+      "bytes": 1078,
+      "sha256": "56e6e1bfd217f3090c53770f512219155bd9f55dc148273320d2c5d156cf51c8"
+    },
+    {
+      "path": "data/hyps/hyp.Objects365.yaml",
+      "bytes": 698,
+      "sha256": "016119a2e4270d66a08d1854ea469bd16d74e2e832611db0449ee746d35ed73d"
+    },
+    {
+      "path": "data/hyps/hyp.VOC.yaml",
+      "bytes": 1181,
+      "sha256": "7c88ae69cbe3d25bd6c6e0e0d10c7455e287044f6ce6efc81b5b11e89c8461a2"
+    },
+    {
+      "path": "data/hyps/hyp.no-augmentation.yaml",
+      "bytes": 1680,
+      "sha256": "1650a6b28f5d18e9d6d0fca623a195bb6b0241b72d495a4969ab687d9c137c11"
+    },
+    {
+      "path": "data/hyps/hyp.scratch-high.yaml",
+      "bytes": 1680,
+      "sha256": "f6e44c609dc6a52cd7405597c9981ce2f1c7c1ccf0fd3b529b4f560277a00c64"
+    },
+    {
+      "path": "data/hyps/hyp.scratch-low.yaml",
+      "bytes": 1688,
+      "sha256": "a1e5914af40a3300ee831481cebfe8a8ff3d19bb93da19db5a5f0aadf020da93"
+    },
+    {
+      "path": "data/hyps/hyp.scratch-med.yaml",
+      "bytes": 1682,
+      "sha256": "533b0b73a27febd55efacb24ea8bf4ff8a43c9bded32bafdbce9ab0122f76929"
+    },
+    {
+      "path": "data/images/bus.jpg",
+      "bytes": 487438,
+      "sha256": "33b198a1d2839bb9ac4c65d61f9e852196793cae9a0781360859425f6022b69c"
+    },
+    {
+      "path": "data/images/zidane.jpg",
+      "bytes": 168949,
+      "sha256": "356dad2107bb0254e4e4a81bc1d9c7140043e88569d546e5b404b19bffa77d0a"
+    },
+    {
+      "path": "data/objects365.yaml",
+      "bytes": 9223,
+      "sha256": "5c6a8e0ea8a924ecb9fe6867601f027b3b8338a9d8ab15257c5a5afc7e1611e5"
+    },
+    {
+      "path": "data/scripts/download_weights.sh",
+      "bytes": 666,
+      "sha256": "40ad238d7bb426d6ab1abf8f39f4ee1cc99c153256963454c3a2989a43bd8fbb"
+    },
+    {
+      "path": "data/scripts/get_coco.sh",
+      "bytes": 1599,
+      "sha256": "164692079927b2cdc7616db8d83aa6aee1c1cdb603877f67d40e4f1cb6f26756"
+    },
+    {
+      "path": "data/scripts/get_coco128.sh",
+      "bytes": 643,
+      "sha256": "2b1379388d09fb604ff3fb64e1dc9250b1d71382b7802e598a5d94458d0459c8"
+    },
+    {
+      "path": "data/scripts/get_imagenet.sh",
+      "bytes": 1700,
+      "sha256": "c443c25e9788db6f502fdf06df2699ad0ff18e8eae4f07c45d6bb2acdf7b32d2"
+    },
+    {
+      "path": "data/train2017_yolo.yaml",
+      "bytes": 1206,
+      "sha256": "6b169c096e1a91f1900facec22c9a967e099596b62d7a8036fbc44a7b1423d48"
+    },
+    {
+      "path": "data/val2017_yolo.yaml",
+      "bytes": 1121,
+      "sha256": "fb3040bcfb43f792501316c12c562d61ae3c61af18c6d6bf391c903d0c731917"
+    },
+    {
+      "path": "data/voc.yaml",
+      "bytes": 3518,
+      "sha256": "b7ea2867da89a9f92caf9f594dd49b155950071419398f25c8cf37eed1c6231b"
+    },
+    {
+      "path": "data/xView.yaml",
+      "bytes": 5190,
+      "sha256": "f8542ef9afd908b34215fd76783007af94f3cf1dd800804e5223869a7dc39eb8"
+    },
+    {
+      "path": "dpu_silu_decompose_AB5.py",
+      "bytes": 5035,
+      "sha256": "4b3e7ea5393a452499c2f786a76e526db5fe30ad227a441542cc8b258d83e03a"
+    },
+    {
+      "path": "dpu_silu_experiment.py",
+      "bytes": 4214,
+      "sha256": "ec9b8c843a1a47a78cd01a0b68ae0e058bbe00c8461adfa230cd4d9e8bffaef4"
+    },
+    {
+      "path": "export.py",
+      "bytes": 69560,
+      "sha256": "d69a4786ff3b89cb6ac43b5694ab2fcb13c73853d8f1b90398a3f3a5df5d6b72"
+    },
+    {
+      "path": "export_dpu_wrapper_AB3.py",
+      "bytes": 6409,
+      "sha256": "92c440db38ae74dd0a1d1aa27a45d7717cca9ffbe16fca897123b714339bf310"
+    },
+    {
+      "path": "inspect_common_AB2.py",
+      "bytes": 477,
+      "sha256": "733208fe1a05f36cbb4c7941b4f91baa829a22e765b66ee8a4122bca03c7717c"
+    },
+    {
+      "path": "inspect_model_AB1.py",
+      "bytes": 4309,
+      "sha256": "ed0c2a072576d56074d277ea37409a3a1ea55cb5a118989b69eba79f6d54cbb7"
+    },
+    {
+      "path": "models/__init__.py",
+      "bytes": 70,
+      "sha256": "966e8c72415808f4dba88a17ef0d2cfdd6b176335e05e296e835e9a6fd7e4143"
+    },
+    {
+      "path": "models/common.py",
+      "bytes": 52872,
+      "sha256": "61a203a62bfed252e09f0b7074544464df65fb46179bf153e9c9a0e54bc2fd14"
+    },
+    {
+      "path": "models/common_orig.py",
+      "bytes": 51262,
+      "sha256": "c21ad28bc38254615233745d7f27d2084dc0284c39d2b1d0c65b7229b1855ea9"
+    },
+    {
+      "path": "models/experimental.py",
+      "bytes": 5389,
+      "sha256": "a98f31437641114f8d786ca2b89555c0afb25b30bb89967e57228930a74b0e70"
+    },
+    {
+      "path": "models/hub/anchors.yaml",
+      "bytes": 3363,
+      "sha256": "081c96539e4f056db3118a51a6e5dc5f16ef203f026d90186a5d2bb912de1e45"
+    },
+    {
+      "path": "models/hub/yolov5-bifpn.yaml",
+      "bytes": 1466,
+      "sha256": "71cdc755cbeb8255e82063109a035ce8c5392abb1d65c99ad599c304bf1473d0"
+    },
+    {
+      "path": "models/hub/yolov5-fpn.yaml",
+      "bytes": 1255,
+      "sha256": "771bed6e90eea3c567c7ccbc37e40b70a51f52a4f0ebade9c796cc289a16c7ef"
+    },
+    {
+      "path": "models/hub/yolov5-p2.yaml",
+      "bytes": 1726,
+      "sha256": "34ae626e9fb4284e8344624b554c90208b7ed149e4e3be62ea826e8f5d21c962"
+    },
+    {
+      "path": "models/hub/yolov5-p34.yaml",
+      "bytes": 1266,
+      "sha256": "8764440c80b2f2167bf7dcbfcf657b7dd00449838561e82508617fd4ae524b6e"
+    },
+    {
+      "path": "models/hub/yolov5-p6.yaml",
+      "bytes": 1781,
+      "sha256": "2fdb967270fa8cbe9d808549e19dfb6b4d4ba1b909c72d393e557bc1a6caa2bc"
+    },
+    {
+      "path": "models/hub/yolov5-p7.yaml",
+      "bytes": 2166,
+      "sha256": "55fe3e184ca9ae68c8eee138a98621c4dff6aa12003f81c16f0f6c7fb05935ee"
+    },
+    {
+      "path": "models/hub/yolov5-panet.yaml",
+      "bytes": 1450,
+      "sha256": "3cdb5717753b655abab02cca4b06cc19088b618874b249b472d59d9c3c038124"
+    },
+    {
+      "path": "models/hub/yolov5l6.yaml",
+      "bytes": 1861,
+      "sha256": "b3e140d7dece70cffa5eb4fdc9dbf4aacd80602cd6cd03ccab5f37a29f7bf341"
+    },
+    {
+      "path": "models/hub/yolov5m6.yaml",
+      "bytes": 1863,
+      "sha256": "f683bf81dc5ae8e82d542325065a784ab30665f6001834315dd99e3e6875afd8"
+    },
+    {
+      "path": "models/hub/yolov5n6.yaml",
+      "bytes": 1863,
+      "sha256": "aabbdc70c12de6ed9c93b608a0508e28473d68355781a3a2120153e651417956"
+    },
+    {
+      "path": "models/hub/yolov5s-LeakyReLU.yaml",
+      "bytes": 1539,
+      "sha256": "a90bd0de1825519cbe24d20cc0a4b8153f90dc5022793a2af2d420a99dbc69c7"
+    },
+    {
+      "path": "models/hub/yolov5s-ghost.yaml",
+      "bytes": 1526,
+      "sha256": "b8f7a1dff9a72d0703dd5dbcd23c571600d2f2c12696fe97475cd3f73f5e90f0"
+    },
+    {
+      "path": "models/hub/yolov5s-transformer.yaml",
+      "bytes": 1483,
+      "sha256": "695291cc692301015456d9bc5009dd8a95f100335188001cb900d01f7ad904ad"
+    },
+    {
+      "path": "models/hub/yolov5s6.yaml",
+      "bytes": 1863,
+      "sha256": "f5f25d6baf96d2d11927a7fda2e52c393c27f06e3474b22215d10c517b5f4f2b"
+    },
+    {
+      "path": "models/hub/yolov5x6.yaml",
+      "bytes": 1863,
+      "sha256": "f22455ebfc6262ffece055adb3e98da977405fe57dc4c9a286a7c3f3739e80a5"
+    },
+    {
+      "path": "models/segment/yolov5l-seg.yaml",
+      "bytes": 1454,
+      "sha256": "5a9a54b2a2a4395092e6fc4eb2a68a07655fe05b6e45f81916eb9e59c844691e"
+    },
+    {
+      "path": "models/segment/yolov5m-seg.yaml",
+      "bytes": 1456,
+      "sha256": "c19ed6b52cdaaec3625a800adee842480bead74d13df1a9153adac8a94cd4c3e"
+    },
+    {
+      "path": "models/segment/yolov5n-seg.yaml",
+      "bytes": 1456,
+      "sha256": "cbd1b52d71d4a07aa76fa130b199e9bc2e81bee13b208aba524a5b0602b36d6a"
+    },
+    {
+      "path": "models/segment/yolov5s-seg.yaml",
+      "bytes": 1455,
+      "sha256": "cde2e4e6445d80abd4526127ad0b1265d70d8aa38d9f647d34bc49a364fdf61e"
+    },
+    {
+      "path": "models/segment/yolov5x-seg.yaml",
+      "bytes": 1456,
+      "sha256": "bcef2b1bcbe409d8de07b2415abb6eeda2d1e4c32a4f92067a2c68e5a51f7e6b"
+    },
+    {
+      "path": "models/tf.py",
+      "bytes": 33314,
+      "sha256": "3d48c919a18bbf22c39951f90061613d31c5049c963aab30dc91839e136dd1cb"
+    },
+    {
+      "path": "models/yolo.py",
+      "bytes": 20895,
+      "sha256": "f08182148d1ebdcca4e5d2494f66a1a39bdcd1eb0ed19a1caf1e4a321966ba68"
+    },
+    {
+      "path": "models/yolov3-spp.yaml",
+      "bytes": 1615,
+      "sha256": "a9932634b84c6d2eb7a131d25496b190c41ae95eeb80ce1ecc7c75322c647f22"
+    },
+    {
+      "path": "models/yolov3-tiny.yaml",
+      "bytes": 1272,
+      "sha256": "68adf540af897fc86c942fa609b11c02a5f5b61ede006e2922bf97e214f34b56"
+    },
+    {
+      "path": "models/yolov3.yaml",
+      "bytes": 1606,
+      "sha256": "6d7dac193edd0773b6ab91b703f3474a9552a6cfda8fb375772f62c78640aaf6"
+    },
+    {
+      "path": "models/yolov3_merged.yaml",
+      "bytes": 1634,
+      "sha256": "7507d28f0a2bb5ceda8614a55fe648a36f28e9fdd4db842984f5af5c3203a05b"
+    },
+    {
+      "path": "models/yolov3_merged_23.yaml",
+      "bytes": 1641,
+      "sha256": "3ab8e85ee280613dd82d354b8d8eba06c732767841cd3f9218d74a141f383258"
+    },
+    {
+      "path": "models/yolov3_orig.yaml",
+      "bytes": 1606,
+      "sha256": "6d7dac193edd0773b6ab91b703f3474a9552a6cfda8fb375772f62c78640aaf6"
+    },
+    {
+      "path": "models/yolov5l.yaml",
+      "bytes": 1444,
+      "sha256": "4a681a932a93665b5f142655a229eec230bb82e468025ddaf1ad290b58500d84"
+    },
+    {
+      "path": "models/yolov5m.yaml",
+      "bytes": 1446,
+      "sha256": "17be8c9ed37b970434c27062f7f80ae7d5c45653d8e2f94d67261437e0c0089d"
+    },
+    {
+      "path": "models/yolov5n.yaml",
+      "bytes": 1446,
+      "sha256": "ed4e1e0f35babe80f6e22abf89a7b8ac19cdeb25a4d8c1d7081fe40e03634e80"
+    },
+    {
+      "path": "models/yolov5s.yaml",
+      "bytes": 1446,
+      "sha256": "30a9a73b399dcd11211292008f145d3dad47c3c0d5d91003b30d8a87afd56914"
+    },
+    {
+      "path": "models/yolov5x.yaml",
+      "bytes": 1446,
+      "sha256": "e38a48ce41e6fa72a42e2b81125b898068902fad0ee3954eaa5b843464e99492"
+    },
+    {
+      "path": "quantize_vitis_AB4.py",
+      "bytes": 14284,
+      "sha256": "21ccdaa94af37feea1827520c44f3a704b381b291a24682f7cf3b58ee3e5e93b"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 3649,
+      "sha256": "089e1b1cda36529290616537ff058ffa90a8a52e6cf64dc2d2717d8b381f7c42"
+    },
+    {
+      "path": "train.py",
+      "bytes": 67240,
+      "sha256": "bdba9d88b3b00be2f21e23e4cc28ced849dcaed3d7dfb5460b2ff4f6b784c12a"
+    },
+    {
+      "path": "train_lrelu.py",
+      "bytes": 1592,
+      "sha256": "f0ba151c7fa98213a4e4312229aaff430f2899c5692834132ecc64d1b7695ad2"
+    },
+    {
+      "path": "utils/__init__.py",
+      "bytes": 3356,
+      "sha256": "badc7c5013fa2b22b9c1c25ea2c7fdeabe6098b2afa6d0aed08987e4d6708183"
+    },
+    {
+      "path": "utils/activations.py",
+      "bytes": 5540,
+      "sha256": "5e11582e47bcc18796196c0cc6142102709b968083b44e2eefce4b3cabf95d79"
+    },
+    {
+      "path": "utils/augmentations.py",
+      "bytes": 18448,
+      "sha256": "870135a6b291ebd2c5ea678c5369afcb897aded61057cc715ee3084c6098b21b"
+    },
+    {
+      "path": "utils/autoanchor.py",
+      "bytes": 7967,
+      "sha256": "4e50d028f86bfcf0e8a25e41623155835faa23cc9fcffa5032b3c589f2ddca17"
+    },
+    {
+      "path": "utils/autobatch.py",
+      "bytes": 3119,
+      "sha256": "aded1889d957457344e52bf80adb9655f31e09f914be8d7082b8e9b46b9a2a13"
+    },
+    {
+      "path": "utils/aws/__init__.py",
+      "bytes": 70,
+      "sha256": "966e8c72415808f4dba88a17ef0d2cfdd6b176335e05e296e835e9a6fd7e4143"
+    },
+    {
+      "path": "utils/aws/mime.sh",
+      "bytes": 846,
+      "sha256": "7a90ad7bfe4c6cb785e93b86472e5e7ecb631b1cef75e7709518dd75a4ee5220"
+    },
+    {
+      "path": "utils/aws/resume.py",
+      "bytes": 1318,
+      "sha256": "6755a6eb16fd860b5fe8a7d6bc45a828fe0934dfbc2d54a1de5bc2bb7a2efc9d"
+    },
+    {
+      "path": "utils/aws/userdata.sh",
+      "bytes": 1319,
+      "sha256": "67fa7fa0f975680d673e5fd7f2e23543d15a2f19575d64f07e4e544d366850f5"
+    },
+    {
+      "path": "utils/callbacks.py",
+      "bytes": 2751,
+      "sha256": "d94d74ebb0f6f45043e22cfc6cb8e16b9432900d790433a229d9f734f719da68"
+    },
+    {
+      "path": "utils/dataloaders.py",
+      "bytes": 58592,
+      "sha256": "55e813e1acfe326221483fa2163338ad46075856a7b6b51e98b388022b2b1bdc"
+    },
+    {
+      "path": "utils/docker/Dockerfile",
+      "bytes": 2685,
+      "sha256": "de3b4c65ea52b75e566d46681b147937a5721a5bd2bc069d87ad55d3090c0742"
+    },
+    {
+      "path": "utils/docker/Dockerfile-arm64",
+      "bytes": 1696,
+      "sha256": "1b778d6c507ed9093e7bdd418b950d40c58723d2701f3998a9d53adbc0c4adde"
+    },
+    {
+      "path": "utils/docker/Dockerfile-cpu",
+      "bytes": 1949,
+      "sha256": "b708f52b16a58bc882f9eb5e237f88e9ae1c87a3c2feb2ce27fe184e4bee7781"
+    },
+    {
+      "path": "utils/downloads.py",
+      "bytes": 5184,
+      "sha256": "adf80a82ff6d6c0fecebae4196584e19a1c5442df17792390dabf3339109e362"
+    },
+    {
+      "path": "utils/flask_rest_api/README.md",
+      "bytes": 3890,
+      "sha256": "f21ca18b4573a894d93af9d8d8600c56e9d2612094b13c948a83e6cd72376b3e"
+    },
+    {
+      "path": "utils/flask_rest_api/example_request.py",
+      "bytes": 391,
+      "sha256": "7d2238dcb7d16e12ee35817da22f4380548e17fa0b6e0aac1f909206593b0ceb"
+    },
+    {
+      "path": "utils/flask_rest_api/restapi.py",
+      "bytes": 1597,
+      "sha256": "61e814b86b7121657a36fef2489197767f95b1143453cfff0b5dc30a7529816a"
+    },
+    {
+      "path": "utils/general.py",
+      "bytes": 51016,
+      "sha256": "a8ce25bd7fed48eb2a4171a2427ac86bc5ae2a9164bfeb80be499debdb55eb6e"
+    },
+    {
+      "path": "utils/google_app_engine/Dockerfile",
+      "bytes": 821,
+      "sha256": "1022017f403f421a253bb3bcd694dd6d52db0fbe6ec1018c3122a9479fec0bc8"
+    },
+    {
+      "path": "utils/google_app_engine/additional_requirements.txt",
+      "bytes": 264,
+      "sha256": "53dcfbce5f6580591831837cacaf51c6c4578f3aca4eb7e4963f1ecd4916dbbd"
+    },
+    {
+      "path": "utils/google_app_engine/app.yaml",
+      "bytes": 245,
+      "sha256": "5d8e1088d66860d95832226d024edfa85bbb1402ab8e8351212a582b887ebb91"
+    },
+    {
+      "path": "utils/loggers/__init__.py",
+      "bytes": 18583,
+      "sha256": "a4cb5c2b7fe7b798f76b5e1e4c002d90beaec9d3204edc10237c1f1da3366e8b"
+    },
+    {
+      "path": "utils/loggers/clearml/README.md",
+      "bytes": 12349,
+      "sha256": "ad8d7f01e4ce4f46f2ea5c16654db0ab89499926091864057c6b453de4e0b3e9"
+    },
+    {
+      "path": "utils/loggers/clearml/__init__.py",
+      "bytes": 70,
+      "sha256": "966e8c72415808f4dba88a17ef0d2cfdd6b176335e05e296e835e9a6fd7e4143"
+    },
+    {
+      "path": "utils/loggers/clearml/clearml_utils.py",
+      "bytes": 7785,
+      "sha256": "826de6e1a166ea0774b671849f5c9e0b90c8698f6ea917c883e4a16463353a8d"
+    },
+    {
+      "path": "utils/loggers/clearml/hpo.py",
+      "bytes": 5317,
+      "sha256": "3d0e1151c2b7b918daf3829cac5150e354d6d5cbd7226503b1b101c8774a92f5"
+    },
+    {
+      "path": "utils/loggers/comet/README.md",
+      "bytes": 11552,
+      "sha256": "c7b16cbc5ebf88ddfda7925610730fb12ef3f707f89dc8ad8e924efe734bacef"
+    },
+    {
+      "path": "utils/loggers/comet/__init__.py",
+      "bytes": 21941,
+      "sha256": "bfde609ea7f8646bdfff1d2e56b4de77d677fab3d551dfbd7ffced9908af281c"
+    },
+    {
+      "path": "utils/loggers/comet/comet_utils.py",
+      "bytes": 4845,
+      "sha256": "2bba7cd283c24160437aba096195970fe3ff2cbfb754f898e5e2bff6fd6ad348"
+    },
+    {
+      "path": "utils/loggers/comet/hpo.py",
+      "bytes": 6948,
+      "sha256": "1f7791dccaff3a12538982aee2e3779b6cede4c38848604918da2927bbae4366"
+    },
+    {
+      "path": "utils/loggers/comet/optimizer_config.json",
+      "bytes": 2427,
+      "sha256": "ec1a7130e5fadf9ea7ce5fcc892310aa63caf63da8a3937530471e1407fc27e5"
+    },
+    {
+      "path": "utils/loggers/wandb/__init__.py",
+      "bytes": 70,
+      "sha256": "966e8c72415808f4dba88a17ef0d2cfdd6b176335e05e296e835e9a6fd7e4143"
+    },
+    {
+      "path": "utils/loggers/wandb/wandb_utils.py",
+      "bytes": 8183,
+      "sha256": "1d83dbe16e8561fc56826b0da676b2412bc64fdf373a78fcb79ec630369ad316"
+    },
+    {
+      "path": "utils/loss.py",
+      "bytes": 11118,
+      "sha256": "80ef16739a630887606e2af7f1bb496e06941f0cdc80e1ca6feaadaa9a5fb0f4"
+    },
+    {
+      "path": "utils/metrics.py",
+      "bytes": 15665,
+      "sha256": "853a70a5183221f479d7c057f67a822ecc6b00a5a0b53c1219a191a2201abf4d"
+    },
+    {
+      "path": "utils/plots.py",
+      "bytes": 20242,
+      "sha256": "14a864435cf8efd4dfe5978da113934b8b781e6403a4b0765172e0ab1a27a2ee"
+    },
+    {
+      "path": "utils/segment/__init__.py",
+      "bytes": 70,
+      "sha256": "966e8c72415808f4dba88a17ef0d2cfdd6b176335e05e296e835e9a6fd7e4143"
+    },
+    {
+      "path": "utils/segment/augmentations.py",
+      "bytes": 3541,
+      "sha256": "ef89e7dfcd117715c3f8533f3d89d28285795fee8307bcecb6e5c626e60f93cc"
+    },
+    {
+      "path": "utils/segment/dataloaders.py",
+      "bytes": 13616,
+      "sha256": "0dda35488be57cd26d24744f85b33903e178ea4d40d2514b2ff6921788fdf8e0"
+    },
+    {
+      "path": "utils/segment/general.py",
+      "bytes": 5971,
+      "sha256": "896135eefa27cdf5b0bdfefa36df01e04c6bd8b356b28b670d23f868df753d9a"
+    },
+    {
+      "path": "utils/segment/loss.py",
+      "bytes": 9269,
+      "sha256": "a89cb98470e319787ca3cf935fc44efd510d907466b29822f1b6628e893eec1a"
+    },
+    {
+      "path": "utils/segment/metrics.py",
+      "bytes": 5949,
+      "sha256": "f5828943ba45b4639faaf669721dc607c5e767351b2a04c88e69c2515f166dde"
+    },
+    {
+      "path": "utils/segment/plots.py",
+      "bytes": 6631,
+      "sha256": "48105c8e6b4ba0e5ff6bd3b020158b407c2b57912984ecb90d94e289c6acd95d"
+    },
+    {
+      "path": "utils/torch_utils.py",
+      "bytes": 21618,
+      "sha256": "677238fc718d3206a8eae3c879493f0419da3b79033246bb1b8b081408660c41"
+    },
+    {
+      "path": "utils/triton.py",
+      "bytes": 3846,
+      "sha256": "01fece6136e61f02e8704b45561fc81ca9c9e6f520cc67b6a4580307ac80fe1f"
+    },
+    {
+      "path": "val.py",
+      "bytes": 30604,
+      "sha256": "6c611f59f9470cfa1aa52b6fe223d39ef7c846356bcb00d13bc715ae4686b2fe"
+    },
+    {
+      "path": "vitis_compat/np2_pickle_compat.py",
+      "bytes": 1300,
+      "sha256": "a62558ad2f554b2e1329475490e6860dc3a8c0a3f7458314b8e5298c4e148ed3"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/__init__.py",
+      "bytes": 744,
+      "sha256": "3d276ab16e9d9edd73e73f7747a3f637a586833f6c0d90d12863f9dfd1bbeff4"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_base.py",
+      "bytes": 66543,
+      "sha256": "6b047cd4606d25bc5cb08f2bc7696fe287c4dcd96065f3b3dd4eaf70d6563fa7"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_compat.py",
+      "bytes": 4133,
+      "sha256": "219deb38df8956007b3d11e40283641f874c78296c9b5a4933a05bdcb0c55300"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_core/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_core/data.py",
+      "bytes": 12041,
+      "sha256": "f170bc5b6d70c435a080bbc9612298b27df786a7a0bff9a3d7a099caa75990e3"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_core/exceptions.py",
+      "bytes": 1179,
+      "sha256": "67636536df49f69e4dd020867d2234e9f98a324841b3eecd3c6b0854f57a3ffc"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_core/groupby.py",
+      "bytes": 4727,
+      "sha256": "8048bc68db28da719923b139d9c24fc79b0b904e797dbe26f4c22f063e4e47a9"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_core/moves.py",
+      "bytes": 7550,
+      "sha256": "61194e69768d16efbad1751997fb26eaad8a83c1fc9244c1c7ba4923780511b3"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_core/plot.py",
+      "bytes": 68564,
+      "sha256": "7a8643261c0f4415327147e6685e0872b404ccf87ab0a10551674b3fa215259d"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_core/properties.py",
+      "bytes": 30613,
+      "sha256": "192615d0df9f36e4ca74c36e5cee15dbaa7fbd6b603b5ce6605cea70b2fbefd8"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_core/rules.py",
+      "bytes": 5646,
+      "sha256": "8b6fa0ae82660f7f053c7f2bdf10a104511d0e7bc3dae72d8dd689b4c0ed7b32"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_core/scales.py",
+      "bytes": 35305,
+      "sha256": "1ea7266f7a04715e5e356ba61a25ac6865695dd089d41eade42ff4a4004d7b7c"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_core/subplots.py",
+      "bytes": 9964,
+      "sha256": "95fa57fc60123fcb8180b595a7a24a42b0c0240a8accf55bc4ed789a09bff84a"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_core/typing.py",
+      "bytes": 1601,
+      "sha256": "341d1a4ee65ad05487174e4cf4edadce58f3a37ccead327cc38a76a9c936c267"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_docstrings.py",
+      "bytes": 6464,
+      "sha256": "bfb5478944b809d876d3001f50ae0a550a483b45bb13410bda3f415ab7e7095f"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_marks/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_marks/area.py",
+      "bytes": 5222,
+      "sha256": "2837e4e8055c64a8fbe6f414f2379ac5b8e6f4a6428087e32ad3b39ef3f974a1"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_marks/bar.py",
+      "bytes": 9137,
+      "sha256": "9933de231ce6861b5c2ae653fea3597c9121d08ad6a903a8e48cd69326e4f8e8"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_marks/base.py",
+      "bytes": 10206,
+      "sha256": "1ce70d16e6a1c62b85d942c4c479ff057da0208b091cbc6e571cca3a7cb34b1b"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_marks/dot.py",
+      "bytes": 6623,
+      "sha256": "c490ef0b06f4864208f932ac64f7a18ff48e884e98147c4088dd2c893254cc5e"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_marks/line.py",
+      "bytes": 8845,
+      "sha256": "a2dead361675aa26a6e1bee4a235bcf76071a97c83b28b2c3c1b743e5e0cb102"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_marks/text.py",
+      "bytes": 2257,
+      "sha256": "7b01b053add02db61779195372d3503aa6a2ef3ed0ddf4e1d047e22b90e48ec0"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_statistics.py",
+      "bytes": 24946,
+      "sha256": "f291bb6ade95b566ffba345e237f6a4c1ef4bd616001f0a64db5a60e64c99ad5"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_stats/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_stats/aggregation.py",
+      "bytes": 3684,
+      "sha256": "5aff447829b5169cb269a63593b4aa54db73e573f2151fa1eb8bcfc45b4c2a12"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_stats/base.py",
+      "bytes": 2633,
+      "sha256": "b7894f9830e728f837554fba1305583a56204881ad07dce22f6439cbe4fe4e75"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_stats/counting.py",
+      "bytes": 8481,
+      "sha256": "c270256dd3086bbe794af91f3d11a8c846b856a9fac39a2e9a9e602aced582bf"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_stats/density.py",
+      "bytes": 8676,
+      "sha256": "c39a68e40327be3db5eae9fc66e0f03f32591dcff87356253552b0527defc2a7"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_stats/order.py",
+      "bytes": 2259,
+      "sha256": "5e60ceff0247e141e1054feca010c40a170d0e8afb9efca3a5aa1178f24c2549"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_stats/regression.py",
+      "bytes": 1283,
+      "sha256": "5a7396346ae7f124b7d97bc3d28a3c7112fa441015918f03968274b5e7dec8bb"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/_testing.py",
+      "bytes": 2320,
+      "sha256": "c64bb3e7c66aebcbe255a75616c9c937d8ec0f397726a2003631b41a08db8ffa"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/algorithms.py",
+      "bytes": 4188,
+      "sha256": "bda972b1d2c64f6897a0d8d003c1adff165d4a63519bfea68a5242b51df31fac"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/axisgrid.py",
+      "bytes": 87560,
+      "sha256": "a5508a5ed2a4a4db0684ff71b39146231243b6f7d7f616988acb9b4a2341b47b"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/categorical.py",
+      "bytes": 121881,
+      "sha256": "5f77a3c7cac64ca669a8dec8c76aa9c32193bddfbde967ebab2469b98afa87fa"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/cm.py",
+      "bytes": 66038,
+      "sha256": "f209b5441c841725b417bb24af50edfd428fdb9bab142b01f72418db9f0cb4c0"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/colors/__init__.py",
+      "bytes": 88,
+      "sha256": "5b661d5c11e553ac4a49ebd818b001900fc28db0ff140a488eca4d0b6be052ce"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/colors/crayons.py",
+      "bytes": 4330,
+      "sha256": "8aa371331e06f093f7876cde29595399fd67cddc6c565cf78e421be35f777d2c"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/colors/xkcd_rgb.py",
+      "bytes": 35379,
+      "sha256": "f80792af1c27aed0e7f865961aef11400e759d75a01f02a65a89635501403f2a"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/distributions.py",
+      "bytes": 86810,
+      "sha256": "705b09b25ce81ba110c67b659af4aa2dd0fac3e636189ce7c719765b39b6354c"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/external/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/external/appdirs.py",
+      "bytes": 8969,
+      "sha256": "d793f06fc51a31b13e9dc034be132912e753d96cd0ac52952f0c0a092c975797"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/external/docscrape.py",
+      "bytes": 23296,
+      "sha256": "9c1ac437652c9dd25ab4eb429c51ca2282a9c8e91569e5ca52e23a256f716ccf"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/external/husl.py",
+      "bytes": 6666,
+      "sha256": "e3df4275bdfa63f58dbf763acbeaabe47df00d0c1a649af8a6bf6c945432d5ce"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/external/kde.py",
+      "bytes": 13726,
+      "sha256": "0c8bc1b51b021366ed9cc7b011d3c535cb8f56ad773aed96c08d80dd8369c414"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/external/version.py",
+      "bytes": 13401,
+      "sha256": "f237a4f4725bdbe644b5877c637d32b99633922b24a73b03ebaef66277e4d30c"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/matrix.py",
+      "bytes": 47353,
+      "sha256": "1b5751bf50e52a165176f3a5428eccb21c8117014acd46dc92ff74ce678b7ca6"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/miscplot.py",
+      "bytes": 1334,
+      "sha256": "790c43699c54f398f1c3d35776bcfe7cd4e69c479ed1732959520610359c77d7"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/objects.py",
+      "bytes": 2208,
+      "sha256": "1745088ef9845a0e712982696a64a0fc9eb238f1f4c24a719fb5fa3a87c42f05"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/palettes.py",
+      "bytes": 27857,
+      "sha256": "f2728aa5d53cd73a2a2f167d59e789292785eb58d7f0aab44266918c1a82a54c"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/rcmod.py",
+      "bytes": 15937,
+      "sha256": "66d5b59a68dbf97ea727675bfade3e4fa3c27ad5c2d480c1092912357efe28db"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/regression.py",
+      "bytes": 34049,
+      "sha256": "3353358982c168f4c099f0d278b065bc3af648d7a61dc7708c70c56b2d3fa1a3"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/relational.py",
+      "bytes": 34630,
+      "sha256": "530d2f5606f33bd189bdef544242a1f7ba37dac7a243fbda0786765426b1a211"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/utils.py",
+      "bytes": 29131,
+      "sha256": "730bf483279b90b2f48c81567d563836debd01df7f71b5e33846ae87fd1010fc"
+    },
+    {
+      "path": "vitis_compat/site/seaborn/widgets.py",
+      "bytes": 14564,
+      "sha256": "b8e66c97b6eaeda01726808fc3a539808093016ec5eeb4c3d77ad572ce774ec5"
+    },
+    {
+      "path": "vitis_compat/site/seaborn-0.13.2.dist-info/INSTALLER",
+      "bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+    },
+    {
+      "path": "vitis_compat/site/seaborn-0.13.2.dist-info/LICENSE.md",
+      "bytes": 1491,
+      "sha256": "357ad276e086fab501163d4e9a0ae13c2fd0647eb08d2305fbc0ca3813892601"
+    },
+    {
+      "path": "vitis_compat/site/seaborn-0.13.2.dist-info/METADATA",
+      "bytes": 5381,
+      "sha256": "98cfe2b7a5004466cdd5c7c8ccf016ebdcfa0337fc177ea7aad27f527c53fc96"
+    },
+    {
+      "path": "vitis_compat/site/seaborn-0.13.2.dist-info/RECORD",
+      "bytes": 7555,
+      "sha256": "7bf7b6215e2340238f3223faf79b0bb5b345c6a4a79d231bfa84e33f96d57d56"
+    },
+    {
+      "path": "vitis_compat/site/seaborn-0.13.2.dist-info/REQUESTED",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vitis_compat/site/seaborn-0.13.2.dist-info/WHEEL",
+      "bytes": 81,
+      "sha256": "1196c6921ec87b83e865f450f08d19b8ff5592537f4ef719e83484e546abe33e"
+    },
+    {
+      "path": "vitis_compat/ultralytics/__init__.py",
+      "bytes": 681,
+      "sha256": "fc7d17c7342d774ab107fb942bca575083fbf1b086e2e54b122c78805489bbf1"
+    },
+    {
+      "path": "vitis_compat/ultralytics/utils/__init__.py",
+      "bytes": 71,
+      "sha256": "0e2cb08e87f3b9bdde120f28d8bf8603be3bb0fda8f7af2d67989ce6b9624f30"
+    },
+    {
+      "path": "vitis_compat/ultralytics/utils/checks.py",
+      "bytes": 212,
+      "sha256": "f6aaeeebb976a32f28db96f62b8f9f95f1684cce876e493a618fb67775fc22bb"
+    },
+    {
+      "path": "vitis_compat/ultralytics/utils/patches.py",
+      "bytes": 438,
+      "sha256": "f781e412c7697e757888effe34438555884735885ecdec5a6d2dc7b4ea1163c8"
+    },
+    {
+      "path": "vitis_compat/ultralytics/utils/plotting.py",
+      "bytes": 4229,
+      "sha256": "52ac62cacd46b98b875c9cec8c6e77da66ee6e994b742331cec5e6cfc361edf2"
+    },
+    {
+      "path": "vitis_compat/ultralytics/utils/torch_utils.py",
+      "bytes": 467,
+      "sha256": "f68f2b0090a77d170870e8f8829859f3131ca563b37a7403d5d1571760c9d2df"
+    },
+    {
+      "path": "vitis_run.sh",
+      "bytes": 1001,
+      "sha256": "0d37dd0d904973eef10706ef9c83269e24992145c4668392e3786b40bf50f159"
+    },
+    {
+      "path": "yolov3_merged23_e75.pt",
+      "bytes": 69334808,
+      "sha256": "0753ca6e7d04ff9ad30d49a84702e75693d285f7d204578b54f10a3e90ff12bc"
+    },
+    {
+      "path": "yolov3_original.pt",
+      "bytes": 124230822,
+      "sha256": "45815a4be528d095ebb96678ddcd01da785f7e5324b361c923b2fd0cf08e65ac"
+    }
+  ],
+  "subsequent_changes": [
+    "vitis_run.sh: isolated Codex mounts and workdir",
+    "investigation/: scripts, report, evidence",
+    "baseline_80class.pt: independent copied existing best.pt"
+  ]
+}

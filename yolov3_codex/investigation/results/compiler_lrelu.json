@@ -1,0 +1,84 @@
+{
+  "xmodel": "/results/recompiled_lrelu/candidate.xmodel",
+  "sha256": "23c31b16637476db0ce0dcce7a2bbbd233e33c56c39f3d2424d5c39fa2e4ddae",
+  "subgraphs": {
+    "USER": 1,
+    "DPU": 1,
+    "CPU": 3
+  },
+  "cpu_graph_ops": {
+    "fix2float": 3
+  },
+  "unsupported_or_internal_cpu_ops": [],
+  "literal_zero_cpu_requested": false,
+  "pass": true,
+  "acceptance": "one DPU subgraph; deploy raw INT8 runner; terminal fix2float may exist in unused graph wrapper",
+  "dpu": [
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__input_0_fix",
+          "dims": [
+            1,
+            416,
+            416,
+            3
+          ],
+          "fix_point": 6
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv2d_m1__ret_255_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            255
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv2d_m2__ret_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            255
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv2d_m0__ret_253_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            255
+          ],
+          "fix_point": 3
+        }
+      ],
+      "fingerprint": null,
+      "workload": 33318554659
+    }
+  ],
+  "compiler": {
+    "argv": [
+      "vai_c_xir",
+      "-x",
+      "/workspace/yolov3_test/quantize_result_lrelu/yolov3_lrelu_int.xmodel",
+      "-a",
+      "/opt/vitis_ai/compiler/arch/DPUCVDX8G/VCK190/arch.json",
+      "-o",
+      "/results/recompiled_lrelu",
+      "-n",
+      "candidate"
+    ],
+    "returncode": 0,
+    "arch": "{\n    \"target\": \"DPUCVDX8G_ISA3_C32B6\"\n}\n",
+    "arch_sha256": "a927bd2520a9711f9328063e7c1d17f817278a4a54775db0d868bb92393929a5",
+    "input_sha256": "af1ae9c349ec1ac3ea26e957cdae617c1b9ce4c8db9021fd310326df19b9f295"
+  },
+  "gate_note": "Input data-fix is an input marker, not fallback computation; corrected gate excludes this marker."
+}

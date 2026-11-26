@@ -1,0 +1,11 @@
+{
+  "gpu_training_started": false,
+  "queued_gpu_training": false,
+  "new_trained_model": false,
+  "new_heldout_score": null,
+  "new_board_kpi": null,
+  "host_policy": "No GPU on original workstation. Continue only on other idle machine.",
+  "board_lock_observed_owner": "claude normal_full baseline; left untouched",
+  "baseline_fp16_bytes": 69344263,
+  "baseline_md5": "c6ccd7069a6d1571e8171f25583ca1f4"
+}

@@ -1,0 +1,8 @@
+{
+  "artifact": "yolov3_codex/investigation/results/recompiled_lrelu/candidate.xmodel",
+  "compressed_artifact": "yolov3_codex/investigation/results/recompiled_lrelu/candidate.xmodel.gz",
+  "sha256_uncompressed": "23c31b16637476db0ce0dcce7a2bbbd233e33c56c39f3d2424d5c39fa2e4ddae",
+  "bytes_before": 34858232,
+  "bytes_after": 24722445,
+  "reason": "Regenerable compiler-test duplicate compressed and uncompressed scratch removed under user disk policy."
+}

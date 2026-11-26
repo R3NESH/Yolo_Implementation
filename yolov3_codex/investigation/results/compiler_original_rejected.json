@@ -1,0 +1,4386 @@
+{
+  "xmodel": "/workspace/yolov3_test/compiled_orig/yolov3_vck190_orig.xmodel",
+  "sha256": "6f0fbcd77c077e90eb0504450bdfcd3052069fa2f0908f72d76e16abdedeb276",
+  "subgraphs": {
+    "USER": 1,
+    "DPU": 73,
+    "CPU": 75
+  },
+  "cpu_graph_ops": {
+    "fix2float": 75,
+    "sigmoid": 72,
+    "float2fix": 72
+  },
+  "unsupported_or_internal_cpu_ops": [
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_0__Conv2d_conv__ret_3_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_0__SiLUDecomposed_act__ret_7",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_0__SiLUDecomposed_act__ret_7",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_0__SiLUDecomposed_act__ret_7_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_1__Conv2d_conv__ret_11_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_1__SiLUDecomposed_act__ret_15",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_1__SiLUDecomposed_act__ret_15",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_1__SiLUDecomposed_act__ret_15_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_2__Conv_cv1__Conv2d_conv__ret_19_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_2__Conv_cv1__SiLUDecomposed_act__ret_23",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_2__Conv_cv1__SiLUDecomposed_act__ret_23_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_2__Conv_cv1__SiLUDecomposed_act__ret_23",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_2__Conv_cv2__SiLUDecomposed_act__ret_31_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_2__Conv_cv2__Conv2d_conv__ret_27_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_2__Conv_cv2__SiLUDecomposed_act__ret_31",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_2__Conv_cv2__SiLUDecomposed_act__ret_31",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_3__SiLUDecomposed_act__ret_41_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_3__Conv2d_conv__ret_37_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_3__SiLUDecomposed_act__ret_41",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_3__SiLUDecomposed_act__ret_41",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_49_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_45_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_49",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_49",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_53_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_57",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_57_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_57",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_67",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_67_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_63_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_67",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_75_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_75",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_71_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_75",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_5__SiLUDecomposed_act__ret_85_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_5__Conv2d_conv__ret_81_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_5__SiLUDecomposed_act__ret_85",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_5__SiLUDecomposed_act__ret_85",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_89_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_93",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_93",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_93_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_101_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_97_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_101",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_101",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_107_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_111",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_111_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_111",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_115_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_119",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_119_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_119",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__Conv_cv1__SiLUDecomposed_act__ret_129",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__Conv_cv1__SiLUDecomposed_act__ret_129_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__Conv_cv1__Conv2d_conv__ret_125_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__Conv_cv1__SiLUDecomposed_act__ret_129",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__Conv_cv2__SiLUDecomposed_act__ret_137",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__Conv_cv2__SiLUDecomposed_act__ret_137_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__Conv_cv2__Conv2d_conv__ret_133_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__Conv_cv2__SiLUDecomposed_act__ret_137",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__Conv_cv1__Conv2d_conv__ret_143_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__Conv_cv1__SiLUDecomposed_act__ret_147",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__Conv_cv1__SiLUDecomposed_act__ret_147_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__Conv_cv1__SiLUDecomposed_act__ret_147",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__Conv_cv2__SiLUDecomposed_act__ret_155_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__Conv_cv2__SiLUDecomposed_act__ret_155",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__Conv_cv2__Conv2d_conv__ret_151_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__Conv_cv2__SiLUDecomposed_act__ret_155",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__Conv_cv1__SiLUDecomposed_act__ret_165_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__Conv_cv1__Conv2d_conv__ret_161_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__Conv_cv1__SiLUDecomposed_act__ret_165",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__Conv_cv1__SiLUDecomposed_act__ret_165",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__Conv_cv2__Conv2d_conv__ret_169_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__Conv_cv2__SiLUDecomposed_act__ret_173",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__Conv_cv2__SiLUDecomposed_act__ret_173",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__Conv_cv2__SiLUDecomposed_act__ret_173_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__Conv_cv1__SiLUDecomposed_act__ret_183_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__Conv_cv1__Conv2d_conv__ret_179_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__Conv_cv1__SiLUDecomposed_act__ret_183",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__Conv_cv1__SiLUDecomposed_act__ret_183",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__Conv_cv2__Conv2d_conv__ret_187_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__Conv_cv2__SiLUDecomposed_act__ret_191",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__Conv_cv2__SiLUDecomposed_act__ret_191_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__Conv_cv2__SiLUDecomposed_act__ret_191",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__Conv_cv1__SiLUDecomposed_act__ret_201_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__Conv_cv1__Conv2d_conv__ret_197_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__Conv_cv1__SiLUDecomposed_act__ret_201",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__Conv_cv1__SiLUDecomposed_act__ret_201",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__Conv_cv2__Conv2d_conv__ret_205_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__Conv_cv2__SiLUDecomposed_act__ret_209",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__Conv_cv2__SiLUDecomposed_act__ret_209_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__Conv_cv2__SiLUDecomposed_act__ret_209",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__Conv_cv1__SiLUDecomposed_act__ret_219",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__Conv_cv1__SiLUDecomposed_act__ret_219_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__Conv_cv1__Conv2d_conv__ret_215_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__Conv_cv1__SiLUDecomposed_act__ret_219",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__Conv_cv2__Conv2d_conv__ret_223_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__Conv_cv2__SiLUDecomposed_act__ret_227",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__Conv_cv2__SiLUDecomposed_act__ret_227_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__Conv_cv2__SiLUDecomposed_act__ret_227",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_7__SiLUDecomposed_act__ret_237",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_7__SiLUDecomposed_act__ret_237_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_7__Conv2d_conv__ret_233_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_7__SiLUDecomposed_act__ret_237",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_245_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_241_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_245",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_245",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_249_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_253",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_253",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_253_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_263_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_259_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_263",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_263",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_267_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_271",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_271_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_271",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__Conv_cv1__Conv2d_conv__ret_277_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__Conv_cv1__SiLUDecomposed_act__ret_281",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__Conv_cv1__SiLUDecomposed_act__ret_281_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__Conv_cv1__SiLUDecomposed_act__ret_281",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__Conv_cv2__SiLUDecomposed_act__ret_289",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__Conv_cv2__SiLUDecomposed_act__ret_289_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__Conv_cv2__Conv2d_conv__ret_285_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__Conv_cv2__SiLUDecomposed_act__ret_289",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__Conv_cv1__SiLUDecomposed_act__ret_299",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__Conv_cv1__SiLUDecomposed_act__ret_299_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__Conv_cv1__Conv2d_conv__ret_295_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__Conv_cv1__SiLUDecomposed_act__ret_299",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__Conv_cv2__Conv2d_conv__ret_303_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__Conv_cv2__SiLUDecomposed_act__ret_307",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__Conv_cv2__SiLUDecomposed_act__ret_307_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__Conv_cv2__SiLUDecomposed_act__ret_307",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__Conv_cv1__SiLUDecomposed_act__ret_317",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__Conv_cv1__SiLUDecomposed_act__ret_317_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__Conv_cv1__Conv2d_conv__ret_313_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__Conv_cv1__SiLUDecomposed_act__ret_317",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__Conv_cv2__SiLUDecomposed_act__ret_325_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__Conv_cv2__Conv2d_conv__ret_321_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__Conv_cv2__SiLUDecomposed_act__ret_325",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__Conv_cv2__SiLUDecomposed_act__ret_325",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__Conv_cv1__Conv2d_conv__ret_331_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__Conv_cv1__SiLUDecomposed_act__ret_335",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__Conv_cv1__SiLUDecomposed_act__ret_335",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__Conv_cv1__SiLUDecomposed_act__ret_335_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__Conv_cv2__SiLUDecomposed_act__ret_343_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__Conv_cv2__Conv2d_conv__ret_339_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__Conv_cv2__SiLUDecomposed_act__ret_343",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__Conv_cv2__SiLUDecomposed_act__ret_343",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__Conv_cv1__Conv2d_conv__ret_349_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__Conv_cv1__SiLUDecomposed_act__ret_353",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__Conv_cv1__SiLUDecomposed_act__ret_353",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__Conv_cv1__SiLUDecomposed_act__ret_353_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__Conv_cv2__Conv2d_conv__ret_357_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__Conv_cv2__SiLUDecomposed_act__ret_361",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__Conv_cv2__SiLUDecomposed_act__ret_361",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__Conv_cv2__SiLUDecomposed_act__ret_361_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__Conv_cv1__Conv2d_conv__ret_367_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__Conv_cv1__SiLUDecomposed_act__ret_371",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__Conv_cv1__SiLUDecomposed_act__ret_371_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__Conv_cv1__SiLUDecomposed_act__ret_371",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__Conv_cv2__SiLUDecomposed_act__ret_379_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__Conv_cv2__SiLUDecomposed_act__ret_379",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__Conv_cv2__Conv2d_conv__ret_375_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__Conv_cv2__SiLUDecomposed_act__ret_379",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_9__SiLUDecomposed_act__ret_389_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_9__Conv2d_conv__ret_385_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_9__SiLUDecomposed_act__ret_389",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_9__SiLUDecomposed_act__ret_389",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_393_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_397",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_397_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_397",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_405",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_405_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_401_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_405",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_415_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_411_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_415",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_415",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_419_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_423",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_423_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_423",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__Conv_cv1__SiLUDecomposed_act__ret_433_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__Conv_cv1__Conv2d_conv__ret_429_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__Conv_cv1__SiLUDecomposed_act__ret_433",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__Conv_cv1__SiLUDecomposed_act__ret_433",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__Conv_cv2__Conv2d_conv__ret_437_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__Conv_cv2__SiLUDecomposed_act__ret_441",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__Conv_cv2__SiLUDecomposed_act__ret_441",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__Conv_cv2__SiLUDecomposed_act__ret_441_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_3__Conv_cv1__SiLUDecomposed_act__ret_451_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_3__Conv_cv1__Conv2d_conv__ret_447_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_3__Conv_cv1__SiLUDecomposed_act__ret_451",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_3__Conv_cv1__SiLUDecomposed_act__ret_451",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_3__Conv_cv2__SiLUDecomposed_act__ret_459_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_3__Conv_cv2__Conv2d_conv__ret_455_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_3__Conv_cv2__SiLUDecomposed_act__ret_459",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_3__Conv_cv2__SiLUDecomposed_act__ret_459",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_11__Conv_cv1__SiLUDecomposed_act__ret_469_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_11__Conv_cv1__Conv2d_conv__ret_465_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_11__Conv_cv1__SiLUDecomposed_act__ret_469",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_11__Conv_cv1__SiLUDecomposed_act__ret_469",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_11__Conv_cv2__Conv2d_conv__ret_473_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_11__Conv_cv2__SiLUDecomposed_act__ret_477",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_11__Conv_cv2__SiLUDecomposed_act__ret_477_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_11__Conv_cv2__SiLUDecomposed_act__ret_477",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_12__SiLUDecomposed_act__ret_485",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_12__SiLUDecomposed_act__ret_485_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_12__Conv2d_conv__ret_481_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_12__SiLUDecomposed_act__ret_485",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_13__Conv2d_conv__ret_489_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_13__SiLUDecomposed_act__ret_493",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_13__SiLUDecomposed_act__ret_493_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_13__SiLUDecomposed_act__ret_493",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_14__SiLUDecomposed_act__ret_501",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_14__SiLUDecomposed_act__ret_501_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_14__Conv2d_conv__ret_497_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_14__SiLUDecomposed_act__ret_501",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_16__SiLUDecomposed_act__ret_517_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_16__Conv2d_conv__ret_513_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_16__SiLUDecomposed_act__ret_517",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_16__SiLUDecomposed_act__ret_517",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_15__Conv2d_conv__ret_505_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_15__SiLUDecomposed_act__ret_509",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_15__SiLUDecomposed_act__ret_509_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_15__SiLUDecomposed_act__ret_509",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_19__Conv_cv1__SiLUDecomposed_act__ret_529",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_19__Conv_cv1__SiLUDecomposed_act__ret_529_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_19__Conv_cv1__Conv2d_conv__ret_525_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_19__Conv_cv1__SiLUDecomposed_act__ret_529",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_19__Conv_cv2__Conv2d_conv__ret_533_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_19__Conv_cv2__SiLUDecomposed_act__ret_537",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_19__Conv_cv2__SiLUDecomposed_act__ret_537_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_19__Conv_cv2__SiLUDecomposed_act__ret_537",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_20__Conv_cv1__SiLUDecomposed_act__ret_545_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_20__Conv_cv1__Conv2d_conv__ret_541_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_20__Conv_cv1__SiLUDecomposed_act__ret_545",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_20__Conv_cv1__SiLUDecomposed_act__ret_545",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_20__Conv_cv2__Conv2d_conv__ret_549_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_20__Conv_cv2__SiLUDecomposed_act__ret_553",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_20__Conv_cv2__SiLUDecomposed_act__ret_553_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_20__Conv_cv2__SiLUDecomposed_act__ret_553",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_21__SiLUDecomposed_act__ret_561",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_21__SiLUDecomposed_act__ret_561_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_21__Conv2d_conv__ret_557_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_21__SiLUDecomposed_act__ret_561",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_23__Conv2d_conv__ret_573_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_23__SiLUDecomposed_act__ret_577",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_23__SiLUDecomposed_act__ret_577_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_23__SiLUDecomposed_act__ret_577",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_22__SiLUDecomposed_act__ret_569",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_22__Conv2d_conv__ret_565_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_22__SiLUDecomposed_act__ret_569",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_22__SiLUDecomposed_act__ret_569_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_26__Conv_cv1__SiLUDecomposed_act__ret_589",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_26__Conv_cv1__SiLUDecomposed_act__ret_589_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_26__Conv_cv1__Conv2d_conv__ret_585_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_26__Conv_cv1__SiLUDecomposed_act__ret_589",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_26__Conv_cv2__Conv2d_conv__ret_593_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_26__Conv_cv2__SiLUDecomposed_act__ret_597",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_26__Conv_cv2__SiLUDecomposed_act__ret_597_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_26__Conv_cv2__SiLUDecomposed_act__ret_597",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_605_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_601_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_605",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_605",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_609_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_613",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_613_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_613",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_621_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_617_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_621",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_621",
+      "type": "sigmoid",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_625_fix_YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_629",
+      "type": "fix2float",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_629_fix",
+      "type": "float2fix",
+      "device": "CPU"
+    },
+    {
+      "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_629",
+      "type": "sigmoid",
+      "device": "CPU"
+    }
+  ],
+  "literal_zero_cpu_requested": false,
+  "pass": false,
+  "acceptance": "one DPU subgraph; deploy raw INT8 runner; terminal fix2float may exist in unused graph wrapper",
+  "dpu": [
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__input_0_fix",
+          "dims": [
+            1,
+            416,
+            416,
+            3
+          ],
+          "fix_point": 6
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_0__Conv2d_conv__ret_3_fix",
+          "dims": [
+            1,
+            416,
+            416,
+            32
+          ],
+          "fix_point": 2
+        }
+      ],
+      "fingerprint": null,
+      "workload": 304578560
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_0__SiLUDecomposed_act__ret_7_fix",
+          "dims": [
+            1,
+            416,
+            416,
+            32
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_0__Conv2d_conv__ret_3_fix",
+          "dims": [
+            1,
+            416,
+            416,
+            32
+          ],
+          "fix_point": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_1__Conv2d_conv__ret_11_fix",
+          "dims": [
+            1,
+            208,
+            208,
+            64
+          ],
+          "fix_point": 2
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1608728576
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_1__SiLUDecomposed_act__ret_15_fix",
+          "dims": [
+            1,
+            208,
+            208,
+            64
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_1__Conv2d_conv__ret_11_fix",
+          "dims": [
+            1,
+            208,
+            208,
+            64
+          ],
+          "fix_point": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_2__Conv_cv1__Conv2d_conv__ret_19_fix",
+          "dims": [
+            1,
+            208,
+            208,
+            32
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_1__SiLUDecomposed_act__ret_17_fix",
+          "dims": [
+            1,
+            208,
+            208,
+            64
+          ],
+          "fix_point": 3
+        }
+      ],
+      "fingerprint": null,
+      "workload": 184131584
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_2__Conv_cv1__SiLUDecomposed_act__ret_23_fix",
+          "dims": [
+            1,
+            208,
+            208,
+            32
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_2__Conv_cv1__Conv2d_conv__ret_19_fix",
+          "dims": [
+            1,
+            208,
+            208,
+            32
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_2__Conv_cv2__Conv2d_conv__ret_27_fix",
+          "dims": [
+            1,
+            208,
+            208,
+            64
+          ],
+          "fix_point": 3
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1600421888
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_2__Conv_cv2__SiLUDecomposed_act__ret_31_fix",
+          "dims": [
+            1,
+            208,
+            208,
+            64
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_2__Conv_cv2__Conv2d_conv__ret_27_fix",
+          "dims": [
+            1,
+            208,
+            208,
+            64
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_1__SiLUDecomposed_act__ret_17_fix",
+          "dims": [
+            1,
+            208,
+            208,
+            64
+          ],
+          "fix_point": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_3__Conv2d_conv__ret_37_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1607344128
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_3__Conv2d_conv__ret_37_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_3__SiLUDecomposed_act__ret_41_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            128
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_3__SiLUDecomposed_act__ret_43_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            128
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_45_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 180670464
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_45_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_49_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            64
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_53_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1597652992
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_57_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_3__SiLUDecomposed_act__ret_43_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            128
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_53_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__ret_61_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            128
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_63_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            64
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 183439360
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_63_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            64
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_67_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            64
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_71_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1597652992
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_0__ret_61_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            128
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_75_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_4__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_71_fix",
+          "dims": [
+            1,
+            104,
+            104,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_5__Conv2d_conv__ret_81_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1601114112
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_5__Conv2d_conv__ret_81_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_5__SiLUDecomposed_act__ret_85_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_5__SiLUDecomposed_act__ret_87_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_89_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 178939904
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_93_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_89_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_97_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1596268544
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_5__SiLUDecomposed_act__ret_87_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_101_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_97_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_107_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__ret_105_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 180324352
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_107_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_111_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_115_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1596268544
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_115_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_0__ret_105_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_119_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__ret_123_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__Conv_cv1__Conv2d_conv__ret_125_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 180324352
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__Conv_cv1__SiLUDecomposed_act__ret_129_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__Conv_cv1__Conv2d_conv__ret_125_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__Conv_cv2__Conv2d_conv__ret_133_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1596268544
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_1__ret_123_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__Conv_cv2__Conv2d_conv__ret_133_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__Conv_cv2__SiLUDecomposed_act__ret_137_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__Conv_cv1__Conv2d_conv__ret_143_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__ret_141_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 180324352
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__Conv_cv1__SiLUDecomposed_act__ret_147_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__Conv_cv1__Conv2d_conv__ret_143_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__Conv_cv2__Conv2d_conv__ret_151_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1596268544
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_2__ret_141_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__Conv_cv2__SiLUDecomposed_act__ret_155_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__Conv_cv2__Conv2d_conv__ret_151_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__ret_159_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__Conv_cv1__Conv2d_conv__ret_161_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 180324352
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__Conv_cv1__SiLUDecomposed_act__ret_165_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__Conv_cv1__Conv2d_conv__ret_161_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__Conv_cv2__Conv2d_conv__ret_169_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1596268544
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__Conv_cv2__SiLUDecomposed_act__ret_173_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_3__ret_159_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__Conv_cv2__Conv2d_conv__ret_169_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__ret_177_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__Conv_cv1__Conv2d_conv__ret_179_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 180324352
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__Conv_cv1__SiLUDecomposed_act__ret_183_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__Conv_cv1__Conv2d_conv__ret_179_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__Conv_cv2__Conv2d_conv__ret_187_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1596268544
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_4__ret_177_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__Conv_cv2__SiLUDecomposed_act__ret_191_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__Conv_cv2__Conv2d_conv__ret_187_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__Conv_cv1__Conv2d_conv__ret_197_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__ret_195_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 180324352
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__Conv_cv1__SiLUDecomposed_act__ret_201_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__Conv_cv1__Conv2d_conv__ret_197_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__Conv_cv2__Conv2d_conv__ret_205_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1596268544
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__Conv_cv2__Conv2d_conv__ret_205_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_5__ret_195_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__Conv_cv2__SiLUDecomposed_act__ret_209_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__Conv_cv1__Conv2d_conv__ret_215_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__ret_213_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 180324352
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__Conv_cv1__Conv2d_conv__ret_215_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__Conv_cv1__SiLUDecomposed_act__ret_219_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__Conv_cv2__Conv2d_conv__ret_223_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1596268544
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__Conv_cv2__Conv2d_conv__ret_223_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_6__ret_213_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__Conv_cv2__SiLUDecomposed_act__ret_227_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__ret_231_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_7__Conv2d_conv__ret_233_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1597999104
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_7__SiLUDecomposed_act__ret_237_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_7__Conv2d_conv__ret_233_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_241_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_7__SiLUDecomposed_act__ret_239_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 178074624
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_241_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_245_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_249_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595576320
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_7__SiLUDecomposed_act__ret_239_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_253_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_249_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_259_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__ret_257_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 178766848
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_263_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_259_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_267_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595576320
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_267_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_0__ret_257_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_271_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__ret_275_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__Conv_cv1__Conv2d_conv__ret_277_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 178766848
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__Conv_cv1__SiLUDecomposed_act__ret_281_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__Conv_cv1__Conv2d_conv__ret_277_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__Conv_cv2__Conv2d_conv__ret_285_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595576320
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_1__ret_275_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__Conv_cv2__Conv2d_conv__ret_285_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__Conv_cv2__SiLUDecomposed_act__ret_289_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__Conv_cv1__Conv2d_conv__ret_295_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__ret_293_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 178766848
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__Conv_cv1__SiLUDecomposed_act__ret_299_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__Conv_cv1__Conv2d_conv__ret_295_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__Conv_cv2__Conv2d_conv__ret_303_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595576320
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_2__ret_293_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__Conv_cv2__Conv2d_conv__ret_303_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__Conv_cv2__SiLUDecomposed_act__ret_307_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__Conv_cv1__Conv2d_conv__ret_313_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__ret_311_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 178766848
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__Conv_cv1__SiLUDecomposed_act__ret_317_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__Conv_cv1__Conv2d_conv__ret_313_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__Conv_cv2__Conv2d_conv__ret_321_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595576320
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__Conv_cv2__SiLUDecomposed_act__ret_325_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_3__ret_311_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__Conv_cv2__Conv2d_conv__ret_321_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__ret_329_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__Conv_cv1__Conv2d_conv__ret_331_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 178766848
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__Conv_cv1__SiLUDecomposed_act__ret_335_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__Conv_cv1__Conv2d_conv__ret_331_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__Conv_cv2__Conv2d_conv__ret_339_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595576320
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_4__ret_329_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__Conv_cv2__SiLUDecomposed_act__ret_343_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__Conv_cv2__Conv2d_conv__ret_339_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__Conv_cv1__Conv2d_conv__ret_349_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__ret_347_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 178766848
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__Conv_cv1__SiLUDecomposed_act__ret_353_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__Conv_cv1__Conv2d_conv__ret_349_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__Conv_cv2__Conv2d_conv__ret_357_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595576320
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_5__ret_347_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__Conv_cv2__SiLUDecomposed_act__ret_361_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__Conv_cv2__Conv2d_conv__ret_357_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__Conv_cv1__Conv2d_conv__ret_367_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__ret_365_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 178766848
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__Conv_cv1__SiLUDecomposed_act__ret_371_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__Conv_cv1__Conv2d_conv__ret_367_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__Conv_cv2__Conv2d_conv__ret_375_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595576320
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__Conv_cv2__Conv2d_conv__ret_375_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_6__ret_365_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__Conv_cv2__SiLUDecomposed_act__ret_379_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_9__Conv2d_conv__ret_385_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__ret_383_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1596441600
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_9__SiLUDecomposed_act__ret_389_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_9__Conv2d_conv__ret_385_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_393_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_9__SiLUDecomposed_act__ret_391_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 177641984
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_397_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_393_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_401_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595230208
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_9__SiLUDecomposed_act__ret_391_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_405_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_401_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_411_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__ret_409_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 177988096
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_415_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_411_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_419_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595230208
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_419_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_0__ret_409_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_423_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__ret_427_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__Conv_cv1__Conv2d_conv__ret_429_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 177988096
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__Conv_cv1__SiLUDecomposed_act__ret_433_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__Conv_cv1__Conv2d_conv__ret_429_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__Conv_cv2__Conv2d_conv__ret_437_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595230208
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__Conv_cv2__Conv2d_conv__ret_437_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_1__ret_427_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__Conv_cv2__SiLUDecomposed_act__ret_441_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_3__Conv_cv1__Conv2d_conv__ret_447_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__ret_445_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 177988096
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_3__Conv_cv1__SiLUDecomposed_act__ret_451_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_3__Conv_cv1__Conv2d_conv__ret_447_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_3__Conv_cv2__Conv2d_conv__ret_455_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595230208
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_2__ret_445_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_3__Conv_cv2__Conv2d_conv__ret_455_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_10__Bottleneck_3__Conv_cv2__SiLUDecomposed_act__ret_459_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_11__Conv_cv1__Conv2d_conv__ret_465_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 177988096
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_11__Conv_cv1__SiLUDecomposed_act__ret_469_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_11__Conv_cv1__Conv2d_conv__ret_465_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_11__Conv_cv2__Conv2d_conv__ret_473_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595230208
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_11__Conv_cv2__Conv2d_conv__ret_473_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_11__Conv_cv2__SiLUDecomposed_act__ret_477_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_12__Conv2d_conv__ret_481_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 177641984
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_12__SiLUDecomposed_act__ret_485_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_12__Conv2d_conv__ret_481_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_13__Conv2d_conv__ret_489_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595230208
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_13__Conv2d_conv__ret_489_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_13__SiLUDecomposed_act__ret_493_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_14__Conv2d_conv__ret_497_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 177641984
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_14__Conv2d_conv__ret_497_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_14__SiLUDecomposed_act__ret_501_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            512
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_16__Conv2d_conv__ret_513_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_15__Conv2d_conv__ret_505_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 3
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1639575808
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_15__Conv2d_conv__ret_505_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_15__SiLUDecomposed_act__ret_509_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            1024
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv2d_m2__ret_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            255
+          ],
+          "fix_point": 3
+        }
+      ],
+      "fingerprint": null,
+      "workload": 88647767
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_16__SiLUDecomposed_act__ret_517_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_8__Bottleneck_7__ret_383_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_16__Conv2d_conv__ret_513_fix",
+          "dims": [
+            1,
+            13,
+            13,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_19__Conv_cv1__Conv2d_conv__ret_525_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 266073600
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_19__Conv_cv1__SiLUDecomposed_act__ret_529_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_19__Conv_cv1__Conv2d_conv__ret_525_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_19__Conv_cv2__Conv2d_conv__ret_533_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595576320
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_19__Conv_cv2__Conv2d_conv__ret_533_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_19__Conv_cv2__SiLUDecomposed_act__ret_537_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_20__Conv_cv1__Conv2d_conv__ret_541_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 178074624
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_20__Conv_cv1__SiLUDecomposed_act__ret_545_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_20__Conv_cv1__Conv2d_conv__ret_541_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_20__Conv_cv2__Conv2d_conv__ret_549_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1595576320
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_20__Conv_cv2__Conv2d_conv__ret_549_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_20__Conv_cv2__SiLUDecomposed_act__ret_553_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_21__Conv2d_conv__ret_557_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 178074624
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_21__Conv2d_conv__ret_557_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_21__SiLUDecomposed_act__ret_561_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            256
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_23__Conv2d_conv__ret_573_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_22__Conv2d_conv__ret_565_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 3
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1639965184
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_22__Conv2d_conv__ret_565_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_22__SiLUDecomposed_act__ret_569_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            512
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv2d_m1__ret_635_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            255
+          ],
+          "fix_point": 3
+        }
+      ],
+      "fingerprint": null,
+      "workload": 177381724
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_23__SiLUDecomposed_act__ret_577_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_6__Bottleneck_7__ret_231_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv_layers__ModuleList_23__Conv2d_conv__ret_573_fix",
+          "dims": [
+            1,
+            26,
+            26,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_26__Conv_cv1__Conv2d_conv__ret_585_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 266333184
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_26__Conv_cv1__SiLUDecomposed_act__ret_589_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 7
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_26__Conv_cv1__Conv2d_conv__ret_585_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_26__Conv_cv2__Conv2d_conv__ret_593_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1596268544
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_26__Conv_cv2__Conv2d_conv__ret_593_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Bottleneck_layers__ModuleList_26__Conv_cv2__SiLUDecomposed_act__ret_597_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_601_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 5
+        }
+      ],
+      "fingerprint": null,
+      "workload": 178939904
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_0__Conv_cv1__Conv2d_conv__ret_601_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 5
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_0__Conv_cv1__SiLUDecomposed_act__ret_605_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_609_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1596268544
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_0__Conv_cv2__Conv2d_conv__ret_609_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_0__Conv_cv2__SiLUDecomposed_act__ret_613_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_617_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 4
+        }
+      ],
+      "fingerprint": null,
+      "workload": 178939904
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_1__Conv_cv1__Conv2d_conv__ret_617_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 4
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_1__Conv_cv1__SiLUDecomposed_act__ret_621_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            128
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_625_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 3
+        }
+      ],
+      "fingerprint": null,
+      "workload": 1596268544
+    },
+    {
+      "inputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_1__Conv_cv2__Conv2d_conv__ret_625_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 3
+        },
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Sequential_layers__ModuleList_27__Bottleneck_1__Conv_cv2__SiLUDecomposed_act__ret_629_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            256
+          ],
+          "fix_point": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "YOLOv3DPUWrapper__YOLOv3DPUWrapper_Conv2d_m0__ret_633_fix",
+          "dims": [
+            1,
+            52,
+            52,
+            255
+          ],
+          "fix_point": 3
+        }
+      ],
+      "fingerprint": null,
+      "workload": 355108208
+    }
+  ],
+  "compiler": null
+}

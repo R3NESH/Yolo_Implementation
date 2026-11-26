@@ -1,0 +1,15 @@
+test_content_leakage_and_mount_independent_identity (__main__.Contracts.test_content_leakage_and_mount_independent_identity) ... ok
+test_cpu_one_step_pruning_kd_and_exported_raw_shapes (__main__.Contracts.test_cpu_one_step_pruning_kd_and_exported_raw_shapes) ... /home/aesicdab/Documents/codex_push/yolov3_codex/utils/plots.py:18: DeprecationWarning: Please import `gaussian_filter1d` from the `scipy.ndimage` namespace; the `scipy.ndimage.filters` namespace is deprecated and will be removed in SciPy 2.0.0.
+  from scipy.ndimage.filters import gaussian_filter1d
+[codex] seed=17 step=1 elapsed=0.2s loss=0.156264
+ok
+test_exact_allocation_refuses_non_int8 (__main__.Contracts.test_exact_allocation_refuses_non_int8) ... ok
+test_external_coco_perfect_and_empty_predictions (__main__.Contracts.test_external_coco_perfect_and_empty_predictions) ... ok
+test_final_judge_requires_all_seeds_and_paired_uncertainty (__main__.Contracts.test_final_judge_requires_all_seeds_and_paired_uncertainty) ... ok
+test_full_decode_preserves_predictions_v3_and_v8 (__main__.Contracts.test_full_decode_preserves_predictions_v3_and_v8) ... ok
+test_pareto_and_zero_added_latency (__main__.Contracts.test_pareto_and_zero_added_latency) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.331s
+
+OK

@@ -1,0 +1,15 @@
+{
+  "model_scope": "YOLOv3 only; no detector-family migration",
+  "ssh_host": "root@192.168.1.21",
+  "lock_directory": "/tmp/vck190.lock",
+  "remote_root": "/SD_Card_Backup/Codex",
+  "host_dataset_root": "${COCO_ROOT}",
+  "board_dev_images": "/SD_Card_Backup/YoloV3/val2017",
+  "board_dev_annotations": "/SD_Card_Backup/YoloV3/ann/instances_val2017.json",
+  "power_rails": [],
+  "final_comparison": "Unmodified shared board_kpi_vck190.py; tag codex, kpi_codex, all 5000 images, conf 0.001, IoU 0.45. Reject contention.",
+  "gpu": "Original workstation: no Codex GPU jobs. Training may continue only on the other idle machine.",
+  "status": "Board operations only on original workstation; shared mkdir lock mandatory. Set COCO_ROOT there before quantization.",
+  "annotations_root": "${COCO_ROOT}/annotations",
+  "board_execution_machine": "original workstation only"
+}

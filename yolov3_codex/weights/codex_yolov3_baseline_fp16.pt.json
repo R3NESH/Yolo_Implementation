@@ -1,0 +1,16 @@
+{
+  "source": "/home/aesicdab/Documents/Yolo_v3_AB_New_Clone/yolov3_codex/baseline_80class.pt",
+  "source_bytes": 276736084,
+  "source_md5": "46e08a1f5e7103d5aae6967be2d282b0",
+  "source_sha256": "c1381c6f5f8322a7c60711a95e652f0460ed787efa1b5460632d4fa287c2f15b",
+  "output": "codex_yolov3_baseline_fp16.pt",
+  "bytes": 69344263,
+  "md5": "c6ccd7069a6d1571e8171f25583ca1f4",
+  "sha256": "3b2e0583f32b4607634a6ff3f9a981dae2e4f8b524e393c0b893077e90c8f581",
+  "precision": "fp16",
+  "optimizer_removed": true,
+  "epoch": -1,
+  "parameters": 34528157,
+  "classes": 80,
+  "verification": "all state tensors exactly match the FP16 source inference model"
+}

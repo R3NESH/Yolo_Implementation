@@ -1,0 +1,47 @@
+{
+  "files": [
+    {
+      "source": "/home/aesicdab/Documents/Yolo_v3_AB_New_Clone/yolov3_codex/baseline_80class.pt",
+      "bytes": 276736084,
+      "md5": "46e08a1f5e7103d5aae6967be2d282b0",
+      "recovery": "Recreate from HANDOFF.md or scp/USB from original workstation; do not commit."
+    },
+    {
+      "source": "/home/aesicdab/Documents/Yolo_v3_AB_New_Clone/yolov3_codex/yolov3_original.pt",
+      "bytes": 124230822,
+      "md5": "49f1f61a8cbc6c7857aa4f2753c7a8d7",
+      "recovery": "Recreate from HANDOFF.md or scp/USB from original workstation; do not commit."
+    },
+    {
+      "source": "/home/aesicdab/Documents/Yolo_v3_AB_New_Clone/yolov3_codex/yolov3_merged23_e75.pt",
+      "bytes": 69334808,
+      "md5": "85d9ca01f5c3bddb16c07c06bd636b1f",
+      "recovery": "Recreate from HANDOFF.md or scp/USB from original workstation; do not commit."
+    },
+    {
+      "source": "/home/aesicdab/Documents/Yolo_v3_AB_New_Clone/yolov3_codex/investigation/codex_public_manifest.json",
+      "bytes": 27866217,
+      "md5": "481a5bcd24ab4132a1c0ba32560eed67",
+      "recovery": "Recreate from HANDOFF.md or scp/USB from original workstation; do not commit."
+    },
+    {
+      "source": "/home/aesicdab/Documents/Yolo_v3_AB_New_Clone/yolov3_codex/investigation/results/float_resize_100.json.predictions.json",
+      "bytes": 11782331,
+      "md5": "daa64d6d654ef42fb0e9917772452fd7",
+      "recovery": "Recreate from HANDOFF.md or scp/USB from original workstation; do not commit."
+    },
+    {
+      "source": "/home/aesicdab/Documents/Yolo_v3_AB_New_Clone/yolov3_codex/investigation/results/float_letterbox_100.json.predictions.json",
+      "bytes": 11038881,
+      "md5": "f6538c5185c2125b4b66906c308ae2bd",
+      "recovery": "Recreate from HANDOFF.md or scp/USB from original workstation; do not commit."
+    },
+    {
+      "source": "/home/aesicdab/Documents/Yolo_v3_AB_New_Clone/yolov3_codex/investigation/results/recompiled_lrelu/candidate.xmodel.gz",
+      "bytes": 24722445,
+      "md5": "781b0b24110e70bca47efff9b09b06ad",
+      "recovery": "Recreate from HANDOFF.md or scp/USB from original workstation; do not commit."
+    }
+  ],
+  "dataset": "COCO directory ~27 GB has no single-file MD5; redownload official archives; regenerate manifest per machine."
+}

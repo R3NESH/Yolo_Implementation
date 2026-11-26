@@ -1,0 +1,30 @@
+{
+  "checked_at_utc": "2026-11-26T08:28:01.181505+00:00",
+  "scope": "CPU-only preparation and migration; no GPU training or new board model run",
+  "cpu_tests": {
+    "coordination": 6,
+    "harness": 7,
+    "passed": 13,
+    "skipped": 0,
+    "training_step": "synthetic CPU only; pruning, KD, export and raw output shape checks"
+  },
+  "extra_checks": {
+    "coco_labels_fixture": "passed: person=0, normalized boxes, skip crowd/nonpositive",
+    "python_syntax_files": 117,
+    "baseline_state": "every tensor exactly equals FP16 source inference state",
+    "baseline_bytes": 69344263,
+    "baseline_md5": "c6ccd7069a6d1571e8171f25583ca1f4",
+    "baseline_sha256": "3b2e0583f32b4607634a6ff3f9a981dae2e4f8b524e393c0b893077e90c8f581",
+    "original_head_unchanged": true,
+    "original_index_sha256": "9b6c7feba19b6793fa141b0529f4ae0a2acc824ce1e6ff5d1b7d6ade3d5a8bc7",
+    "forbidden_paths_introduced": [],
+    "new_files_100MB_or_larger": [],
+    "binary_files_to_upload": 1
+  },
+  "limitations": [
+    "Pinned portable environment not installed here; run CPU tests on new machine before training.",
+    "No actual GPU recovery finetune or unbiased held-out/board result exists.",
+    "Historical Vitis compile result archived; not recompiled for this handoff.",
+    "Do not run automatic board-adapter tournament on the remote machine."
+  ]
+}

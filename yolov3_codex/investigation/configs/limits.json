@@ -1,0 +1,15 @@
+{
+  "gpu_hours_per_entry": 24,
+  "max_quantization_drop_absolute": 0.005,
+  "quantization_drop_metrics": ["map50", "map5095"],
+  "dpu_subgraphs": 1,
+  "internal_cpu_fallback_ops": 0,
+  "allow_terminal_output_fix2float_in_unused_graph_wrapper": true,
+  "latency_ceiling_ms": null,
+  "reference_serial_p95_ms": null,
+  "reference_joules_per_image": null,
+  "min_sustained_fps": null,
+  "max_selected_rails_w": null,
+  "max_joules_per_image": null,
+  "note": "No numeric latency/power ceiling supplied. Lock measured reference non-regression limits before selection. Under 0.5% means strictly below 0.5 absolute AP percentage point; also report relative loss."
+}

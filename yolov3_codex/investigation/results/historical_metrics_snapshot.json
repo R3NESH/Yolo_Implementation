@@ -1,0 +1,2049 @@
+[
+  {
+    "source": "yolov3_test/board_results/lrelu_metrics.csv",
+    "sha256": "1b6aa4afe3b08fdfc35e1ebf7ddb81603ff5c9a8cc0c11b5a220632b735cda00",
+    "rows": [
+      {
+        "Metric": "mAP@0.50",
+        "Value": "0.059085"
+      },
+      {
+        "Metric": "mAP@0.50:0.95",
+        "Value": "0.018792"
+      },
+      {
+        "Metric": "mAP@0.75",
+        "Value": "0.006152"
+      },
+      {
+        "Metric": "Recall (AR@100)",
+        "Value": "0.100257"
+      },
+      {
+        "Metric": "Predictions",
+        "Value": "1500000"
+      },
+      {
+        "Metric": "Images",
+        "Value": "5000"
+      }
+    ]
+  },
+  {
+    "source": "yolov3_test/board_results/orig_metrics.csv",
+    "sha256": "73f422ca46ea3b72f38175dbdb16e6f2bacee53922e3104dc1e3b04086e3a327",
+    "rows": [
+      {
+        "Metric": "mAP@0.50",
+        "Value": "0.029867"
+      },
+      {
+        "Metric": "mAP@0.50:0.95",
+        "Value": "0.016753"
+      },
+      {
+        "Metric": "mAP@0.75",
+        "Value": "0.017085"
+      },
+      {
+        "Metric": "Recall (AR@100)",
+        "Value": "0.283552"
+      },
+      {
+        "Metric": "Predictions",
+        "Value": "362551"
+      },
+      {
+        "Metric": "Images",
+        "Value": "5000"
+      }
+    ]
+  },
+  {
+    "source": "yolov3_test/board_results/silu_metrics.csv",
+    "sha256": "d54f515f6c3f06dbafecfacaeeb1477d10b1b1d98cad0ca15552c0640c92bb48",
+    "rows": [
+      {
+        "Metric": "mAP@0.50",
+        "Value": "0.482907"
+      },
+      {
+        "Metric": "mAP@0.50:0.95",
+        "Value": "0.263884"
+      },
+      {
+        "Metric": "mAP@0.75",
+        "Value": "0.256658"
+      },
+      {
+        "Metric": "Recall (AR@100)",
+        "Value": "0.451551"
+      },
+      {
+        "Metric": "Predictions",
+        "Value": "1007510"
+      },
+      {
+        "Metric": "Images",
+        "Value": "5000"
+      }
+    ]
+  },
+  {
+    "source": "yolov3_test/board_results/orig_metrics_shifted.csv",
+    "sha256": "b1e84bdbc3fe8b5b86170c1dae573dd1d58663a0075884b68e5c9c7a2f8c979f",
+    "rows": [
+      {
+        "Metric": "mAP@0.50",
+        "Value": "0.468100"
+      },
+      {
+        "Metric": "mAP@0.50:0.95",
+        "Value": "0.286900"
+      },
+      {
+        "Metric": "mAP@0.75",
+        "Value": "0.306100"
+      },
+      {
+        "Metric": "Recall (AR@100)",
+        "Value": "0.415100"
+      },
+      {
+        "Metric": "Predictions",
+        "Value": "362111"
+      },
+      {
+        "Metric": "Images",
+        "Value": "5000"
+      },
+      {
+        "Metric": "Classes",
+        "Value": "79"
+      },
+      {
+        "Metric": "Note",
+        "Value": "class indices remapped +1 (yolov3_original.pt has no 'person' class)"
+      }
+    ]
+  },
+  {
+    "source": "Yolo_v8_Versal_Implementation/board_results/metrics/yolov8m_metrics.csv",
+    "sha256": "8ceeefb7e0923c91e87dd717aefb9c3ce1e911c1bd5c881aae10d5e503238ef9",
+    "rows": [
+      {
+        "parameter": "model",
+        "value": "yolov8m",
+        "unit": "",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "board",
+        "value": "VCK190, DPUCVDX8G_ISA3_C32B6, batch 6, 333 MHz, VART 3.0.0",
+        "unit": "",
+        "source": "fixed"
+      },
+      {
+        "parameter": "configuration",
+        "value": "INT8, HardSwish, letterbox, 640x640, conf 0.001, IoU 0.45, max_det 300",
+        "unit": "",
+        "source": "fixed"
+      },
+      {
+        "parameter": "fps",
+        "value": "14.34",
+        "unit": "images/s",
+        "source": "measured: wall clock, end-to-end incl. preprocess+DPU+decode+NMS"
+      },
+      {
+        "parameter": "fps_dpu_only",
+        "value": "20.69",
+        "unit": "images/s",
+        "source": "measured: board_eval --benchmark, back-to-back inferences, excludes host decode+NMS"
+      },
+      {
+        "parameter": "latency_per_image",
+        "value": "69.74",
+        "unit": "ms",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "runtime_5000_images",
+        "value": "348",
+        "unit": "s",
+        "source": "measured: wall clock, end-to-end incl. preprocess+DPU+decode+NMS"
+      },
+      {
+        "parameter": "power_idle",
+        "value": "13.30",
+        "unit": "W",
+        "source": "measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "power_under_load",
+        "value": "14.01",
+        "unit": "W",
+        "source": "measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "power_attributable",
+        "value": "0.71",
+        "unit": "W",
+        "source": "load minus idle; measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "energy_per_image",
+        "value": "0.977",
+        "unit": "J/image",
+        "source": "derived: power_under_load / fps, using the CLEAN fps from the scored run - sampling 17 I2C rails perturbs throughput, so the rate observed during sampling is not the rate to divide by"
+      },
+      {
+        "parameter": "energy_per_image_attributable",
+        "value": "0.050",
+        "unit": "J/image",
+        "source": "power_attributable / fps; excludes the board's static draw"
+      },
+      {
+        "parameter": "efficiency",
+        "value": "1.02",
+        "unit": "images/s/W",
+        "source": "fps / power_under_load"
+      },
+      {
+        "parameter": "mAP@0.5",
+        "value": "0.600114",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.5:0.95",
+        "value": "0.425569",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.75",
+        "value": "0.456461",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "AR@100",
+        "value": "0.605190",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.5_independent_scorer",
+        "value": "0.5976",
+        "unit": "",
+        "source": "measured: tools/board_curves.py (own IoU matcher, no pycocotools)"
+      },
+      {
+        "parameter": "float_mAP@0.5",
+        "value": "0.6654",
+        "unit": "",
+        "source": "Versal_AI/benchmarks/pytorch_results.csv (PC float baseline)"
+      },
+      {
+        "parameter": "float_mAP@0.5:0.95",
+        "value": "0.4979",
+        "unit": "",
+        "source": "Versal_AI/benchmarks/pytorch_results.csv (PC float baseline)"
+      },
+      {
+        "parameter": "accuracy_retained@0.5",
+        "value": "90.2",
+        "unit": "%",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "accuracy_retained@0.5:0.95",
+        "value": "85.5",
+        "unit": "%",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "precision",
+        "value": "0.6621",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "recall",
+        "value": "0.5616",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "f1_score",
+        "value": "0.5981",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "operating_confidence",
+        "value": "0.320",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "detections_total",
+        "value": "773508",
+        "unit": "count",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "parameters",
+        "value": "25.90",
+        "unit": "M",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "xmodel_size",
+        "value": "25.36",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_weights",
+        "value": "24.69",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_activations",
+        "value": "32.96",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_input_buffer",
+        "value": "1.17",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_output_buffer",
+        "value": "1.15",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_total",
+        "value": "59.98",
+        "unit": "MiB",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "microcode_size",
+        "value": "393.6",
+        "unit": "KiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "workload",
+        "value": "79.005",
+        "unit": "GOP/image",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "workload_on_arch",
+        "value": "83.248",
+        "unit": "GOP/image",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "dpu_array_efficiency",
+        "value": "94.9",
+        "unit": "%",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "achieved_compute",
+        "value": "1132.9",
+        "unit": "GOP/s",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "conv_modules",
+        "value": "77",
+        "unit": "count",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "dpu_ops",
+        "value": "310",
+        "unit": "count",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "dpu_subgraphs",
+        "value": "1",
+        "unit": "count",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "cpu_ops",
+        "value": "fix2float x3",
+        "unit": "",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "fpga_area_LUT",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_FF",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_BRAM",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_URAM",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_DSP",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "dpu_fingerprint",
+        "value": "433190037845252193",
+        "unit": "",
+        "source": "identical across all four models - one DPU build serves them all"
+      }
+    ]
+  },
+  {
+    "source": "Yolo_v8_Versal_Implementation/board_results/metrics/quantization_effect.csv",
+    "sha256": "575ecc0fb772203635d7f50231ae9dbe8f4a4bc489eaf03c906054f858b9a68e",
+    "rows": [
+      {
+        "model": "yolov8n",
+        "images": "500",
+        "float_silu": "0.5674",
+        "float_hardswish": "0.4809",
+        "int8_hardswish": "0.4714",
+        "activation_delta": "-0.0865",
+        "quant_delta": "-0.0095",
+        "total_delta": "-0.0960",
+        "activation_share_pct": "90%"
+      },
+      {
+        "model": "yolov8s",
+        "images": "500",
+        "float_silu": "0.6448",
+        "float_hardswish": "0.5880",
+        "int8_hardswish": "0.5681",
+        "activation_delta": "-0.0568",
+        "quant_delta": "-0.0199",
+        "total_delta": "-0.0767",
+        "activation_share_pct": "74%"
+      },
+      {
+        "model": "yolov8m",
+        "images": "500",
+        "float_silu": "0.6940",
+        "float_hardswish": "0.6434",
+        "int8_hardswish": "0.6349",
+        "activation_delta": "-0.0505",
+        "quant_delta": "-0.0085",
+        "total_delta": "-0.0591",
+        "activation_share_pct": "86%"
+      },
+      {
+        "model": "yolov8l",
+        "images": "500",
+        "float_silu": "0.7222",
+        "float_hardswish": "0.6689",
+        "int8_hardswish": "0.6618",
+        "activation_delta": "-0.0533",
+        "quant_delta": "-0.0071",
+        "total_delta": "-0.0604",
+        "activation_share_pct": "88%"
+      }
+    ]
+  },
+  {
+    "source": "Yolo_v8_Versal_Implementation/board_results/metrics/yolov8s_metrics.csv",
+    "sha256": "0479a6f4f63b80cf75c27e5bd9205d4b79df71e40fe525b7a6d8fe1f88c33e31",
+    "rows": [
+      {
+        "parameter": "model",
+        "value": "yolov8s",
+        "unit": "",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "board",
+        "value": "VCK190, DPUCVDX8G_ISA3_C32B6, batch 6, 333 MHz, VART 3.0.0",
+        "unit": "",
+        "source": "fixed"
+      },
+      {
+        "parameter": "configuration",
+        "value": "INT8, HardSwish, letterbox, 640x640, conf 0.001, IoU 0.45, max_det 300",
+        "unit": "",
+        "source": "fixed"
+      },
+      {
+        "parameter": "fps",
+        "value": "15.86",
+        "unit": "images/s",
+        "source": "measured: wall clock, end-to-end incl. preprocess+DPU+decode+NMS"
+      },
+      {
+        "parameter": "fps_dpu_only",
+        "value": "22.24",
+        "unit": "images/s",
+        "source": "measured: board_eval --benchmark, back-to-back inferences, excludes host decode+NMS"
+      },
+      {
+        "parameter": "latency_per_image",
+        "value": "63.05",
+        "unit": "ms",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "runtime_5000_images",
+        "value": "315",
+        "unit": "s",
+        "source": "measured: wall clock, end-to-end incl. preprocess+DPU+decode+NMS"
+      },
+      {
+        "parameter": "power_idle",
+        "value": "13.27",
+        "unit": "W",
+        "source": "measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "power_under_load",
+        "value": "14.00",
+        "unit": "W",
+        "source": "measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "power_attributable",
+        "value": "0.73",
+        "unit": "W",
+        "source": "load minus idle; measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "energy_per_image",
+        "value": "0.883",
+        "unit": "J/image",
+        "source": "derived: power_under_load / fps, using the CLEAN fps from the scored run - sampling 17 I2C rails perturbs throughput, so the rate observed during sampling is not the rate to divide by"
+      },
+      {
+        "parameter": "energy_per_image_attributable",
+        "value": "0.046",
+        "unit": "J/image",
+        "source": "power_attributable / fps; excludes the board's static draw"
+      },
+      {
+        "parameter": "efficiency",
+        "value": "1.13",
+        "unit": "images/s/W",
+        "source": "fps / power_under_load"
+      },
+      {
+        "parameter": "mAP@0.5",
+        "value": "0.542305",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.5:0.95",
+        "value": "0.371572",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.75",
+        "value": "0.393132",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "AR@100",
+        "value": "0.560285",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.5_independent_scorer",
+        "value": "0.5391",
+        "unit": "",
+        "source": "measured: tools/board_curves.py (own IoU matcher, no pycocotools)"
+      },
+      {
+        "parameter": "float_mAP@0.5",
+        "value": "0.6106",
+        "unit": "",
+        "source": "Versal_AI/benchmarks/pytorch_results.csv (PC float baseline)"
+      },
+      {
+        "parameter": "float_mAP@0.5:0.95",
+        "value": "0.4440",
+        "unit": "",
+        "source": "Versal_AI/benchmarks/pytorch_results.csv (PC float baseline)"
+      },
+      {
+        "parameter": "accuracy_retained@0.5",
+        "value": "88.8",
+        "unit": "%",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "accuracy_retained@0.5:0.95",
+        "value": "83.7",
+        "unit": "%",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "precision",
+        "value": "0.6523",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "recall",
+        "value": "0.4906",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "f1_score",
+        "value": "0.5482",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "operating_confidence",
+        "value": "0.377",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "detections_total",
+        "value": "637641",
+        "unit": "count",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "parameters",
+        "value": "11.17",
+        "unit": "M",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "xmodel_size",
+        "value": "11.06",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_weights",
+        "value": "10.64",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_activations",
+        "value": "21.44",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_input_buffer",
+        "value": "1.17",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_output_buffer",
+        "value": "1.15",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_total",
+        "value": "34.40",
+        "unit": "MiB",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "microcode_size",
+        "value": "186.9",
+        "unit": "KiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "workload",
+        "value": "28.641",
+        "unit": "GOP/image",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "workload_on_arch",
+        "value": "29.985",
+        "unit": "GOP/image",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "dpu_array_efficiency",
+        "value": "95.5",
+        "unit": "%",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "achieved_compute",
+        "value": "454.2",
+        "unit": "GOP/s",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "conv_modules",
+        "value": "57",
+        "unit": "count",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "dpu_ops",
+        "value": "244",
+        "unit": "count",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "dpu_subgraphs",
+        "value": "1",
+        "unit": "count",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "cpu_ops",
+        "value": "fix2float x3",
+        "unit": "",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "fpga_area_LUT",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_FF",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_BRAM",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_URAM",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_DSP",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "dpu_fingerprint",
+        "value": "433190037845252193",
+        "unit": "",
+        "source": "identical across all four models - one DPU build serves them all"
+      }
+    ]
+  },
+  {
+    "source": "Yolo_v8_Versal_Implementation/board_results/metrics/all_models_metrics.csv",
+    "sha256": "7d0a2e916b06e9ebb3f6b7b0058f68370a65baea1c4986c687c04fab3232b3dc",
+    "rows": [
+      {
+        "parameter": "model",
+        "unit": "",
+        "yolov8n": "yolov8n",
+        "yolov8s": "yolov8s",
+        "yolov8m": "yolov8m",
+        "yolov8l": "yolov8l",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "board",
+        "unit": "",
+        "yolov8n": "VCK190, DPUCVDX8G_ISA3_C32B6, batch 6, 333 MHz, VART 3.0.0",
+        "yolov8s": "VCK190, DPUCVDX8G_ISA3_C32B6, batch 6, 333 MHz, VART 3.0.0",
+        "yolov8m": "VCK190, DPUCVDX8G_ISA3_C32B6, batch 6, 333 MHz, VART 3.0.0",
+        "yolov8l": "VCK190, DPUCVDX8G_ISA3_C32B6, batch 6, 333 MHz, VART 3.0.0",
+        "source": "fixed"
+      },
+      {
+        "parameter": "configuration",
+        "unit": "",
+        "yolov8n": "INT8, HardSwish, letterbox, 640x640, conf 0.001, IoU 0.45, max_det 300",
+        "yolov8s": "INT8, HardSwish, letterbox, 640x640, conf 0.001, IoU 0.45, max_det 300",
+        "yolov8m": "INT8, HardSwish, letterbox, 640x640, conf 0.001, IoU 0.45, max_det 300",
+        "yolov8l": "INT8, HardSwish, letterbox, 640x640, conf 0.001, IoU 0.45, max_det 300",
+        "source": "fixed"
+      },
+      {
+        "parameter": "fps",
+        "unit": "images/s",
+        "yolov8n": "14.38",
+        "yolov8s": "15.86",
+        "yolov8m": "14.34",
+        "yolov8l": "12.45",
+        "source": "measured: wall clock, end-to-end incl. preprocess+DPU+decode+NMS"
+      },
+      {
+        "parameter": "fps_dpu_only",
+        "unit": "images/s",
+        "yolov8n": "22.16",
+        "yolov8s": "22.24",
+        "yolov8m": "20.69",
+        "yolov8l": "15.04",
+        "source": "measured: board_eval --benchmark, back-to-back inferences, excludes host decode+NMS"
+      },
+      {
+        "parameter": "latency_per_image",
+        "unit": "ms",
+        "yolov8n": "69.54",
+        "yolov8s": "63.05",
+        "yolov8m": "69.74",
+        "yolov8l": "80.32",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "runtime_5000_images",
+        "unit": "s",
+        "yolov8n": "347",
+        "yolov8s": "315",
+        "yolov8m": "348",
+        "yolov8l": "401",
+        "source": "measured: wall clock, end-to-end incl. preprocess+DPU+decode+NMS"
+      },
+      {
+        "parameter": "power_idle",
+        "unit": "W",
+        "yolov8n": "13.02",
+        "yolov8s": "13.27",
+        "yolov8m": "13.30",
+        "yolov8l": "12.81",
+        "source": "measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "power_under_load",
+        "unit": "W",
+        "yolov8n": "13.70",
+        "yolov8s": "14.00",
+        "yolov8m": "14.01",
+        "yolov8l": "13.81",
+        "source": "measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "power_attributable",
+        "unit": "W",
+        "yolov8n": "0.69",
+        "yolov8s": "0.73",
+        "yolov8m": "0.71",
+        "yolov8l": "1.01",
+        "source": "load minus idle; measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "energy_per_image",
+        "unit": "J/image",
+        "yolov8n": "0.953",
+        "yolov8s": "0.883",
+        "yolov8m": "0.977",
+        "yolov8l": "1.110",
+        "source": "derived: power_under_load / fps, using the CLEAN fps from the scored run - sampling 17 I2C rails perturbs throughput, so the rate observed during sampling is not the rate to divide by"
+      },
+      {
+        "parameter": "energy_per_image_attributable",
+        "unit": "J/image",
+        "yolov8n": "0.048",
+        "yolov8s": "0.046",
+        "yolov8m": "0.050",
+        "yolov8l": "0.081",
+        "source": "power_attributable / fps; excludes the board's static draw"
+      },
+      {
+        "parameter": "efficiency",
+        "unit": "images/s/W",
+        "yolov8n": "1.05",
+        "yolov8s": "1.13",
+        "yolov8m": "1.02",
+        "yolov8l": "0.90",
+        "source": "fps / power_under_load"
+      },
+      {
+        "parameter": "mAP@0.5",
+        "unit": "",
+        "yolov8n": "0.445271",
+        "yolov8s": "0.542305",
+        "yolov8m": "0.600114",
+        "yolov8l": "0.623348",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.5:0.95",
+        "unit": "",
+        "yolov8n": "0.291348",
+        "yolov8s": "0.371572",
+        "yolov8m": "0.425569",
+        "yolov8l": "0.446702",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.75",
+        "unit": "",
+        "yolov8n": "0.307229",
+        "yolov8s": "0.393132",
+        "yolov8m": "0.456461",
+        "yolov8l": "0.480741",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "AR@100",
+        "unit": "",
+        "yolov8n": "0.494916",
+        "yolov8s": "0.560285",
+        "yolov8m": "0.605190",
+        "yolov8l": "0.618074",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.5_independent_scorer",
+        "unit": "",
+        "yolov8n": "0.4430",
+        "yolov8s": "0.5391",
+        "yolov8m": "0.5976",
+        "yolov8l": "0.6211",
+        "source": "measured: tools/board_curves.py (own IoU matcher, no pycocotools)"
+      },
+      {
+        "parameter": "float_mAP@0.5",
+        "unit": "",
+        "yolov8n": "0.5187",
+        "yolov8s": "0.6106",
+        "yolov8m": "0.6654",
+        "yolov8l": "0.6916",
+        "source": "Versal_AI/benchmarks/pytorch_results.csv (PC float baseline)"
+      },
+      {
+        "parameter": "float_mAP@0.5:0.95",
+        "unit": "",
+        "yolov8n": "0.3681",
+        "yolov8s": "0.4440",
+        "yolov8m": "0.4979",
+        "yolov8l": "0.5244",
+        "source": "Versal_AI/benchmarks/pytorch_results.csv (PC float baseline)"
+      },
+      {
+        "parameter": "accuracy_retained@0.5",
+        "unit": "%",
+        "yolov8n": "85.8",
+        "yolov8s": "88.8",
+        "yolov8m": "90.2",
+        "yolov8l": "90.1",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "accuracy_retained@0.5:0.95",
+        "unit": "%",
+        "yolov8n": "79.1",
+        "yolov8s": "83.7",
+        "yolov8m": "85.5",
+        "yolov8l": "85.2",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "precision",
+        "unit": "",
+        "yolov8n": "0.5889",
+        "yolov8s": "0.6523",
+        "yolov8m": "0.6621",
+        "yolov8l": "0.7295",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "recall",
+        "unit": "",
+        "yolov8n": "0.4123",
+        "yolov8s": "0.4906",
+        "yolov8m": "0.5616",
+        "yolov8l": "0.5559",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "f1_score",
+        "unit": "",
+        "yolov8n": "0.4682",
+        "yolov8s": "0.5482",
+        "yolov8m": "0.5981",
+        "yolov8l": "0.6128",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "operating_confidence",
+        "unit": "",
+        "yolov8n": "0.269",
+        "yolov8s": "0.377",
+        "yolov8m": "0.320",
+        "yolov8l": "0.377",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "detections_total",
+        "unit": "count",
+        "yolov8n": "794255",
+        "yolov8s": "637641",
+        "yolov8m": "773508",
+        "yolov8l": "957300",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "parameters",
+        "unit": "M",
+        "yolov8n": "3.16",
+        "yolov8s": "11.17",
+        "yolov8m": "25.90",
+        "yolov8l": "43.69",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "xmodel_size",
+        "unit": "MiB",
+        "yolov8n": "3.39",
+        "yolov8s": "11.06",
+        "yolov8m": "25.36",
+        "yolov8l": "42.69",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_weights",
+        "unit": "MiB",
+        "yolov8n": "3.01",
+        "yolov8s": "10.64",
+        "yolov8m": "24.69",
+        "yolov8l": "41.65",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_activations",
+        "unit": "MiB",
+        "yolov8n": "11.10",
+        "yolov8s": "21.44",
+        "yolov8m": "32.96",
+        "yolov8l": "49.85",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_input_buffer",
+        "unit": "MiB",
+        "yolov8n": "1.17",
+        "yolov8s": "1.17",
+        "yolov8m": "1.17",
+        "yolov8l": "1.17",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_output_buffer",
+        "unit": "MiB",
+        "yolov8n": "1.15",
+        "yolov8s": "1.15",
+        "yolov8m": "1.15",
+        "yolov8l": "1.15",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_total",
+        "unit": "MiB",
+        "yolov8n": "16.43",
+        "yolov8s": "34.40",
+        "yolov8m": "59.98",
+        "yolov8l": "93.83",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "microcode_size",
+        "unit": "KiB",
+        "yolov8n": "145.5",
+        "yolov8s": "186.9",
+        "yolov8m": "393.6",
+        "yolov8l": "775.4",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "workload",
+        "unit": "GOP/image",
+        "yolov8n": "8.764",
+        "yolov8s": "28.641",
+        "yolov8m": "79.005",
+        "yolov8l": "165.255",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "workload_on_arch",
+        "unit": "GOP/image",
+        "yolov8n": "10.031",
+        "yolov8s": "29.985",
+        "yolov8m": "83.248",
+        "yolov8l": "168.270",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "dpu_array_efficiency",
+        "unit": "%",
+        "yolov8n": "87.4",
+        "yolov8s": "95.5",
+        "yolov8m": "94.9",
+        "yolov8l": "98.2",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "achieved_compute",
+        "unit": "GOP/s",
+        "yolov8n": "126.0",
+        "yolov8s": "454.2",
+        "yolov8m": "1132.9",
+        "yolov8l": "2057.4",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "conv_modules",
+        "unit": "count",
+        "yolov8n": "57",
+        "yolov8s": "57",
+        "yolov8m": "77",
+        "yolov8l": "97",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "dpu_ops",
+        "unit": "count",
+        "yolov8n": "244",
+        "yolov8s": "244",
+        "yolov8m": "310",
+        "yolov8l": "376",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "dpu_subgraphs",
+        "unit": "count",
+        "yolov8n": "1",
+        "yolov8s": "1",
+        "yolov8m": "1",
+        "yolov8l": "1",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "cpu_ops",
+        "unit": "",
+        "yolov8n": "fix2float x3",
+        "yolov8s": "fix2float x3",
+        "yolov8m": "fix2float x3",
+        "yolov8l": "fix2float x3",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "fpga_area_LUT",
+        "unit": "count",
+        "yolov8n": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8s": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8m": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8l": "NOT_APPLICABLE_PER_MODEL",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_FF",
+        "unit": "count",
+        "yolov8n": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8s": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8m": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8l": "NOT_APPLICABLE_PER_MODEL",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_BRAM",
+        "unit": "count",
+        "yolov8n": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8s": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8m": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8l": "NOT_APPLICABLE_PER_MODEL",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_URAM",
+        "unit": "count",
+        "yolov8n": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8s": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8m": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8l": "NOT_APPLICABLE_PER_MODEL",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_DSP",
+        "unit": "count",
+        "yolov8n": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8s": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8m": "NOT_APPLICABLE_PER_MODEL",
+        "yolov8l": "NOT_APPLICABLE_PER_MODEL",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "dpu_fingerprint",
+        "unit": "",
+        "yolov8n": "433190037845252193",
+        "yolov8s": "433190037845252193",
+        "yolov8m": "433190037845252193",
+        "yolov8l": "433190037845252193",
+        "source": "identical across all four models - one DPU build serves them all"
+      }
+    ]
+  },
+  {
+    "source": "Yolo_v8_Versal_Implementation/board_results/metrics/yolov8n_metrics.csv",
+    "sha256": "326c96268d3f6a44c1c3fd6a2625c4a5de0b82eb1f0d35f6733f4423df464070",
+    "rows": [
+      {
+        "parameter": "model",
+        "value": "yolov8n",
+        "unit": "",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "board",
+        "value": "VCK190, DPUCVDX8G_ISA3_C32B6, batch 6, 333 MHz, VART 3.0.0",
+        "unit": "",
+        "source": "fixed"
+      },
+      {
+        "parameter": "configuration",
+        "value": "INT8, HardSwish, letterbox, 640x640, conf 0.001, IoU 0.45, max_det 300",
+        "unit": "",
+        "source": "fixed"
+      },
+      {
+        "parameter": "fps",
+        "value": "14.38",
+        "unit": "images/s",
+        "source": "measured: wall clock, end-to-end incl. preprocess+DPU+decode+NMS"
+      },
+      {
+        "parameter": "fps_dpu_only",
+        "value": "22.16",
+        "unit": "images/s",
+        "source": "measured: board_eval --benchmark, back-to-back inferences, excludes host decode+NMS"
+      },
+      {
+        "parameter": "latency_per_image",
+        "value": "69.54",
+        "unit": "ms",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "runtime_5000_images",
+        "value": "347",
+        "unit": "s",
+        "source": "measured: wall clock, end-to-end incl. preprocess+DPU+decode+NMS"
+      },
+      {
+        "parameter": "power_idle",
+        "value": "13.02",
+        "unit": "W",
+        "source": "measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "power_under_load",
+        "value": "13.70",
+        "unit": "W",
+        "source": "measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "power_attributable",
+        "value": "0.69",
+        "unit": "W",
+        "source": "load minus idle; measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "energy_per_image",
+        "value": "0.953",
+        "unit": "J/image",
+        "source": "derived: power_under_load / fps, using the CLEAN fps from the scored run - sampling 17 I2C rails perturbs throughput, so the rate observed during sampling is not the rate to divide by"
+      },
+      {
+        "parameter": "energy_per_image_attributable",
+        "value": "0.048",
+        "unit": "J/image",
+        "source": "power_attributable / fps; excludes the board's static draw"
+      },
+      {
+        "parameter": "efficiency",
+        "value": "1.05",
+        "unit": "images/s/W",
+        "source": "fps / power_under_load"
+      },
+      {
+        "parameter": "mAP@0.5",
+        "value": "0.445271",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.5:0.95",
+        "value": "0.291348",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.75",
+        "value": "0.307229",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "AR@100",
+        "value": "0.494916",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.5_independent_scorer",
+        "value": "0.4430",
+        "unit": "",
+        "source": "measured: tools/board_curves.py (own IoU matcher, no pycocotools)"
+      },
+      {
+        "parameter": "float_mAP@0.5",
+        "value": "0.5187",
+        "unit": "",
+        "source": "Versal_AI/benchmarks/pytorch_results.csv (PC float baseline)"
+      },
+      {
+        "parameter": "float_mAP@0.5:0.95",
+        "value": "0.3681",
+        "unit": "",
+        "source": "Versal_AI/benchmarks/pytorch_results.csv (PC float baseline)"
+      },
+      {
+        "parameter": "accuracy_retained@0.5",
+        "value": "85.8",
+        "unit": "%",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "accuracy_retained@0.5:0.95",
+        "value": "79.1",
+        "unit": "%",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "precision",
+        "value": "0.5889",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "recall",
+        "value": "0.4123",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "f1_score",
+        "value": "0.4682",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "operating_confidence",
+        "value": "0.269",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "detections_total",
+        "value": "794255",
+        "unit": "count",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "parameters",
+        "value": "3.16",
+        "unit": "M",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "xmodel_size",
+        "value": "3.39",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_weights",
+        "value": "3.01",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_activations",
+        "value": "11.10",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_input_buffer",
+        "value": "1.17",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_output_buffer",
+        "value": "1.15",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_total",
+        "value": "16.43",
+        "unit": "MiB",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "microcode_size",
+        "value": "145.5",
+        "unit": "KiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "workload",
+        "value": "8.764",
+        "unit": "GOP/image",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "workload_on_arch",
+        "value": "10.031",
+        "unit": "GOP/image",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "dpu_array_efficiency",
+        "value": "87.4",
+        "unit": "%",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "achieved_compute",
+        "value": "126.0",
+        "unit": "GOP/s",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "conv_modules",
+        "value": "57",
+        "unit": "count",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "dpu_ops",
+        "value": "244",
+        "unit": "count",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "dpu_subgraphs",
+        "value": "1",
+        "unit": "count",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "cpu_ops",
+        "value": "fix2float x3",
+        "unit": "",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "fpga_area_LUT",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_FF",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_BRAM",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_URAM",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_DSP",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "dpu_fingerprint",
+        "value": "433190037845252193",
+        "unit": "",
+        "source": "identical across all four models - one DPU build serves them all"
+      }
+    ]
+  },
+  {
+    "source": "Yolo_v8_Versal_Implementation/board_results/metrics/yolov8l_metrics.csv",
+    "sha256": "f551770cd0025db32f4be269d4915bd75547bcb166d0ff4529da10098670c0fd",
+    "rows": [
+      {
+        "parameter": "model",
+        "value": "yolov8l",
+        "unit": "",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "board",
+        "value": "VCK190, DPUCVDX8G_ISA3_C32B6, batch 6, 333 MHz, VART 3.0.0",
+        "unit": "",
+        "source": "fixed"
+      },
+      {
+        "parameter": "configuration",
+        "value": "INT8, HardSwish, letterbox, 640x640, conf 0.001, IoU 0.45, max_det 300",
+        "unit": "",
+        "source": "fixed"
+      },
+      {
+        "parameter": "fps",
+        "value": "12.45",
+        "unit": "images/s",
+        "source": "measured: wall clock, end-to-end incl. preprocess+DPU+decode+NMS"
+      },
+      {
+        "parameter": "fps_dpu_only",
+        "value": "15.04",
+        "unit": "images/s",
+        "source": "measured: board_eval --benchmark, back-to-back inferences, excludes host decode+NMS"
+      },
+      {
+        "parameter": "latency_per_image",
+        "value": "80.32",
+        "unit": "ms",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "runtime_5000_images",
+        "value": "401",
+        "unit": "s",
+        "source": "measured: wall clock, end-to-end incl. preprocess+DPU+decode+NMS"
+      },
+      {
+        "parameter": "power_idle",
+        "value": "12.81",
+        "unit": "W",
+        "source": "measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "power_under_load",
+        "value": "13.81",
+        "unit": "W",
+        "source": "measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "power_attributable",
+        "value": "1.01",
+        "unit": "W",
+        "source": "load minus idle; measured: host_vck190/measure_power.py, 17 INA226 rails via /sys/class/hwmon, sustained load (400 back-to-back inferences), 0.5 s sampling"
+      },
+      {
+        "parameter": "energy_per_image",
+        "value": "1.110",
+        "unit": "J/image",
+        "source": "derived: power_under_load / fps, using the CLEAN fps from the scored run - sampling 17 I2C rails perturbs throughput, so the rate observed during sampling is not the rate to divide by"
+      },
+      {
+        "parameter": "energy_per_image_attributable",
+        "value": "0.081",
+        "unit": "J/image",
+        "source": "power_attributable / fps; excludes the board's static draw"
+      },
+      {
+        "parameter": "efficiency",
+        "value": "0.90",
+        "unit": "images/s/W",
+        "source": "fps / power_under_load"
+      },
+      {
+        "parameter": "mAP@0.5",
+        "value": "0.623348",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.5:0.95",
+        "value": "0.446702",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.75",
+        "value": "0.480741",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "AR@100",
+        "value": "0.618074",
+        "unit": "",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "mAP@0.5_independent_scorer",
+        "value": "0.6211",
+        "unit": "",
+        "source": "measured: tools/board_curves.py (own IoU matcher, no pycocotools)"
+      },
+      {
+        "parameter": "float_mAP@0.5",
+        "value": "0.6916",
+        "unit": "",
+        "source": "Versal_AI/benchmarks/pytorch_results.csv (PC float baseline)"
+      },
+      {
+        "parameter": "float_mAP@0.5:0.95",
+        "value": "0.5244",
+        "unit": "",
+        "source": "Versal_AI/benchmarks/pytorch_results.csv (PC float baseline)"
+      },
+      {
+        "parameter": "accuracy_retained@0.5",
+        "value": "90.1",
+        "unit": "%",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "accuracy_retained@0.5:0.95",
+        "value": "85.2",
+        "unit": "%",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "precision",
+        "value": "0.7295",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "recall",
+        "value": "0.5559",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "f1_score",
+        "value": "0.6128",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "operating_confidence",
+        "value": "0.377",
+        "unit": "",
+        "source": "measured: tools/extract_pr_f1.py at the best-F1 confidence, IoU 0.5"
+      },
+      {
+        "parameter": "detections_total",
+        "value": "957300",
+        "unit": "count",
+        "source": "measured: board_eval_vck190.py + pycocotools, val2017 5000 images"
+      },
+      {
+        "parameter": "parameters",
+        "value": "43.69",
+        "unit": "M",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "xmodel_size",
+        "value": "42.69",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_weights",
+        "value": "41.65",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_activations",
+        "value": "49.85",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_input_buffer",
+        "value": "1.17",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_output_buffer",
+        "value": "1.15",
+        "unit": "MiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "ddr_total",
+        "value": "93.83",
+        "unit": "MiB",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "microcode_size",
+        "value": "775.4",
+        "unit": "KiB",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "workload",
+        "value": "165.255",
+        "unit": "GOP/image",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "workload_on_arch",
+        "value": "168.270",
+        "unit": "GOP/image",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "dpu_array_efficiency",
+        "value": "98.2",
+        "unit": "%",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "achieved_compute",
+        "value": "2057.4",
+        "unit": "GOP/s",
+        "source": "derived from the rows above"
+      },
+      {
+        "parameter": "conv_modules",
+        "value": "97",
+        "unit": "count",
+        "source": "read from the .pt checkpoint"
+      },
+      {
+        "parameter": "dpu_ops",
+        "value": "376",
+        "unit": "count",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "dpu_subgraphs",
+        "value": "1",
+        "unit": "count",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "cpu_ops",
+        "value": "fix2float x3",
+        "unit": "",
+        "source": "read from compiled xmodel: xir DPU subgraph attributes"
+      },
+      {
+        "parameter": "fpga_area_LUT",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_FF",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_BRAM",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_URAM",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "fpga_area_DSP",
+        "value": "NOT_APPLICABLE_PER_MODEL",
+        "unit": "count",
+        "source": "Model footprint, not FPGA area. FPGA utilisation (LUT/FF/BRAM/URAM/DSP) belongs to the DPU bitstream, not the model: all four share one DPUCVDX8G_ISA3_C32B6 build (identical dpu_fingerprint), so it does not vary per model, and the figures live in a Vivado report this prebuilt platform does not ship."
+      },
+      {
+        "parameter": "dpu_fingerprint",
+        "value": "433190037845252193",
+        "unit": "",
+        "source": "identical across all four models - one DPU build serves them all"
+      }
+    ]
+  },
+  {
+    "source": "Yolo_v8_Versal_Implementation/board_results/metrics/yolov8s_leaky_metrics.csv",
+    "sha256": "bb46846c7c88737f05d88cf61ad510379f7354baaed08de668021d53b57a7078",
+    "rows": [
+      {
+        "parameter": "model",
+        "value": "yolov8s_leaky",
+        "unit": "",
+        "source": "checkpoint yolov8_leaky_relu_trained_e15.pt"
+      },
+      {
+        "parameter": "board",
+        "value": "VCK190, DPUCVDX8G_ISA3_C32B6, batch 6, 333 MHz, VART 3.0.0",
+        "unit": "",
+        "source": "fixed"
+      },
+      {
+        "parameter": "configuration",
+        "value": "INT8, LeakyReLU(0.1), letterbox, 640x640, conf 0.001, IoU 0.45, max_det 300",
+        "unit": "",
+        "source": "fixed"
+      },
+      {
+        "parameter": "mAP@0.5",
+        "value": "0.510389",
+        "unit": "",
+        "source": "board_eval full run, pycocotools, 5000 images"
+      },
+      {
+        "parameter": "mAP@0.5:0.95",
+        "value": "0.328551",
+        "unit": "",
+        "source": "same"
+      },
+      {
+        "parameter": "mAP@0.75",
+        "value": "0.338326",
+        "unit": "",
+        "source": "same"
+      },
+      {
+        "parameter": "AR@100",
+        "value": "0.528349",
+        "unit": "",
+        "source": "same"
+      },
+      {
+        "parameter": "mAP@0.5_independent_scorer",
+        "value": "0.5060",
+        "unit": "",
+        "source": "tools/board_curves.py"
+      },
+      {
+        "parameter": "float_mAP@0.5",
+        "value": "0.5241",
+        "unit": "",
+        "source": "float model, letterbox 640, all 5000, pycocotools"
+      },
+      {
+        "parameter": "float_mAP@0.5:0.95",
+        "value": "0.3413",
+        "unit": "",
+        "source": "same"
+      },
+      {
+        "parameter": "accuracy_retained@0.5",
+        "value": "97.4",
+        "unit": "%",
+        "source": "derived"
+      },
+      {
+        "parameter": "accuracy_retained@0.5:0.95",
+        "value": "96.3",
+        "unit": "%",
+        "source": "derived"
+      },
+      {
+        "parameter": "precision",
+        "value": "0.5817",
+        "unit": "",
+        "source": "tools/extract_pr_f1.py at best F1"
+      },
+      {
+        "parameter": "recall",
+        "value": "0.4854",
+        "unit": "",
+        "source": "same"
+      },
+      {
+        "parameter": "f1_score",
+        "value": "0.5133",
+        "unit": "",
+        "source": "same"
+      },
+      {
+        "parameter": "operating_confidence",
+        "value": "0.183",
+        "unit": "",
+        "source": "same"
+      },
+      {
+        "parameter": "detections_total",
+        "value": "787079",
+        "unit": "count",
+        "source": "board run"
+      },
+      {
+        "parameter": "fps_dpu_only",
+        "value": "42.8",
+        "unit": "images/s",
+        "source": "board_eval --benchmark 200, x3"
+      },
+      {
+        "parameter": "fps_end_to_end",
+        "value": "14.24",
+        "unit": "images/s",
+        "source": "--limit 1000 --no-eval wall clock"
+      },
+      {
+        "parameter": "fps_scored_run",
+        "value": "10.94",
+        "unit": "images/s",
+        "source": "full 5000-image run, 7:37"
+      },
+      {
+        "parameter": "power_idle",
+        "value": "12.90",
+        "unit": "W",
+        "source": "measure_power.py, 17 INA226 rails"
+      },
+      {
+        "parameter": "power_under_load",
+        "value": "13.80",
+        "unit": "W",
+        "source": "same, 400 back-to-back inferences"
+      },
+      {
+        "parameter": "power_attributable",
+        "value": "0.89",
+        "unit": "W",
+        "source": "load minus idle"
+      },
+      {
+        "parameter": "energy_per_image",
+        "value": "0.972",
+        "unit": "J/image",
+        "source": "load power / 14.20 img/s"
+      },
+      {
+        "parameter": "parameters",
+        "value": "10.612",
+        "unit": "M",
+        "source": "checkpoint"
+      },
+      {
+        "parameter": "workload",
+        "value": "25.543",
+        "unit": "GOP/image",
+        "source": "xir subgraph attribute"
+      },
+      {
+        "parameter": "workload_on_arch",
+        "value": "26.857",
+        "unit": "GOP/image",
+        "source": "same"
+      },
+      {
+        "parameter": "dpu_array_efficiency",
+        "value": "95.1",
+        "unit": "%",
+        "source": "derived"
+      },
+      {
+        "parameter": "ddr_weights",
+        "value": "10.11",
+        "unit": "MiB",
+        "source": "xir REG_0"
+      },
+      {
+        "parameter": "ddr_activations",
+        "value": "21.07",
+        "unit": "MiB",
+        "source": "xir REG_1"
+      },
+      {
+        "parameter": "ddr_total",
+        "value": "33.51",
+        "unit": "MiB",
+        "source": "REG_0..3"
+      },
+      {
+        "parameter": "xmodel_size",
+        "value": "10.52",
+        "unit": "MiB",
+        "source": "file"
+      },
+      {
+        "parameter": "microcode_size",
+        "value": "188.1",
+        "unit": "KiB",
+        "source": "xir mc_code"
+      },
+      {
+        "parameter": "dpu_ops",
+        "value": "226",
+        "unit": "count",
+        "source": "xir"
+      },
+      {
+        "parameter": "dpu_subgraphs",
+        "value": "1",
+        "unit": "count",
+        "source": "vai_c_xir gate"
+      },
+      {
+        "parameter": "cpu_ops",
+        "value": "fix2float x3",
+        "unit": "",
+        "source": "vai_c_xir gate"
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+# Original shared environment: provenance only, not the recommended install recipe.
+# Python 3.12.3
+torch==2.13.0
+torchvision==0.28.0
+numpy==2.5.1
+scipy==1.18.0
+pandas==3.0.5
+matplotlib==3.11.1
+opencv-python==5.0.0.93
+Pillow==12.3.0
+PyYAML==6.0.3
+tqdm==4.70.0
+psutil==7.2.2
+requests==2.34.2
+packaging==26.2
+pycocotools==2.0.11
+# seaborn not installed
+# optuna not installed
+setuptools==83.0.0

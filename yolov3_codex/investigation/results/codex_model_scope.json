@@ -1,0 +1,18 @@
+{
+  "source": "Latest explicit user instruction: work only on YOLOv3",
+  "family": "v3",
+  "migration_candidates_enabled": false,
+  "allowed_work": [
+    "data/class mapping",
+    "activation recovery",
+    "YOLOv3 teacher/student distillation",
+    "native INT8/QAT",
+    "spatial-kernel restoration",
+    "structured pruning",
+    "training recipe and postprocessing"
+  ],
+  "shared_harness_utilities": "Keep the five requested shared scripts unmodified, including their common decoder helpers.",
+  "gpu_training_started": false,
+  "board_jobs_started": 0,
+  "coordination_tests_passed": 6
+}

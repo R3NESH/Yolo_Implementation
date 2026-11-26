@@ -1,0 +1,7 @@
+[
+  "{python}",
+  "yolov3_codex/investigation/deploy_trial.py",
+  "--trial-dir", "{trial_dir}",
+  "--manifest", "{manifest}",
+  "--board-config", "yolov3_codex/investigation/configs/board.json"
+]
